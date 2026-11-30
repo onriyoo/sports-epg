@@ -54,6 +54,30 @@ jobs:
           print("SK 캐시 자동 갱신 성공")
           PYCODE
 
+      - name: Limit SK request timeout
+        run: |
+          python - <<'PY_SK'
+          from pathlib import Path
+          import epg2xml.providers.sk as sk
+
+          p = Path(sk.__file__)
+          s = p.read_text(encoding="utf-8")
+          marker = "class SK(EPGProvider):"
+
+          if marker not in s:
+              raise SystemExit("SK 클래스 확인 실패")
+
+          if "    timeout = 5.0" not in s:
+              s = s.replace(
+                  marker,
+                  marker + "\n    timeout = 5.0\n    retry_attempts = 1",
+                  1
+              )
+              p.write_text(s, encoding="utf-8")
+
+          print("SK 요청시간 5초, 재시도 1회 설정")
+          PY_SK
+
       - name: Collect sports EPG
         run: |
           epg2xml run --config epg2xml_sports.json --channelfile Channel.json --xmlfile sports_update_tmp.xml
