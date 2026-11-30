@@ -2397,7 +2397,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130020000 +0900" stop="20261130050000 +0900" channel="ENA SPORTS">
+  <programme start="20261130020000 +0900" stop="20261130043000 +0900" channel="ENA SPORTS">
     <title lang="ko">2026 데이비스컵 FINALS</title>
     <sub-title lang="ko">결승, 26.11.29</sub-title>
     <desc lang="ko">2026 데이비스컵 FINALS
@@ -2410,7 +2410,20 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130050000 +0900" stop="20261130052000 +0900" channel="ENA SPORTS">
+  <programme start="20261130043000 +0900" stop="20261130071000 +0900" channel="ENA SPORTS">
+    <title lang="ko">2026 데이비스컵 FINALS</title>
+    <sub-title lang="ko">결승, 26.11.29</sub-title>
+    <desc lang="ko">2026 데이비스컵 FINALS
+부제 : 결승, 26.11.29
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130071000 +0900" stop="20261130082000 +0900" channel="ENA SPORTS">
     <title lang="ko">2026-2027 프리메이라리가 하이라이트</title>
     <desc lang="ko">2026-2027 프리메이라리가 하이라이트
 장르 : 스포츠
@@ -2421,31 +2434,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130052000 +0900" stop="20261130073000 +0900" channel="ENA SPORTS">
-    <title lang="ko">황인범 출격대기&gt; 2026-2027 프리메이라리가&lt;12R, FC 포르투:스포르팅 CP, 26.11.30</title>
-    <sub-title lang="ko">황인범 출격대기&gt; 2026-2027 프리메이라리가&lt;12R, FC 포르투:스포르팅 CP, 26.11.30</sub-title>
-    <desc lang="ko">황인범 출격대기&gt; 2026-2027 프리메이라리가&lt;12R, FC 포르투:스포르팅 CP, 26.11.30
-부제 : 황인범 출격대기&gt; 2026-2027 프리메이라리가&lt;12R, FC 포르투:스포르팅 CP, 26.11.30
-장르 : 스포츠
-등급 : 전체 관람가</desc>
-    <category lang="ko">스포츠</category>
-    <category lang="en">Sports</category>
-    <rating system="KR">
-      <value>전체 관람가</value>
-    </rating>
-  </programme>
-  <programme start="20261130073000 +0900" stop="20261130083000 +0900" channel="ENA SPORTS">
-    <title lang="ko">2026-2027 프리메이라리가 하이라이트</title>
-    <desc lang="ko">2026-2027 프리메이라리가 하이라이트
-장르 : 스포츠
-등급 : 전체 관람가</desc>
-    <category lang="ko">스포츠</category>
-    <category lang="en">Sports</category>
-    <rating system="KR">
-      <value>전체 관람가</value>
-    </rating>
-  </programme>
-  <programme start="20261130083000 +0900" stop="20261130100000 +0900" channel="ENA SPORTS">
+  <programme start="20261130082000 +0900" stop="20261130101500 +0900" channel="ENA SPORTS">
     <title lang="ko">2025 싱가포르 세계수영선수권 THE CLIP</title>
     <desc lang="ko">2025 싱가포르 세계수영선수권 THE CLIP
 장르 : 스포츠
@@ -2456,11 +2445,24 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130100000 +0900" stop="20261130121000 +0900" channel="ENA SPORTS">
-    <title lang="ko">2026-2027 프리메이라리가 (재)</title>
-    <sub-title lang="ko">12R, 마리티무:나시오날, 26.11.28</sub-title>
-    <desc lang="ko">2026-2027 프리메이라리가 (재)
-부제 : 12R, 마리티무:나시오날, 26.11.28
+  <programme start="20261130101500 +0900" stop="20261130122500 +0900" channel="ENA SPORTS">
+    <title lang="ko">2026-2027 프리메이라리가</title>
+    <sub-title lang="ko">지연생&gt;&lt;12R, FC 포르투:스포르팅 CP, 26.11.30</sub-title>
+    <desc lang="ko">2026-2027 프리메이라리가
+부제 : 지연생&gt;&lt;12R, FC 포르투:스포르팅 CP, 26.11.30
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130122500 +0900" stop="20261130143000 +0900" channel="ENA SPORTS">
+    <title lang="ko">송민규 리그 1호골&gt; 2026-2027 프리메이라리가&lt;12R, 마리티무:나시오날, 26.11.28 (재)</title>
+    <sub-title lang="ko">송민규 리그 1호골&gt; 2026-2027 프리메이라리가&lt;12R, 마리티무:나시오날, 26.11.28</sub-title>
+    <desc lang="ko">송민규 리그 1호골&gt; 2026-2027 프리메이라리가&lt;12R, 마리티무:나시오날, 26.11.28 (재)
+부제 : 송민규 리그 1호골&gt; 2026-2027 프리메이라리가&lt;12R, 마리티무:나시오날, 26.11.28
 방송 : 재방송
 장르 : 스포츠
 등급 : 전체 관람가</desc>
@@ -2471,7 +2473,74 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130121000 +0900" stop="20261130142000 +0900" channel="ENA SPORTS">
+  <programme start="20261130143000 +0900" stop="20261130160500 +0900" channel="ENA SPORTS">
+    <title lang="ko">이다현 출전&gt; 2026-2027 SV리그 일본여자프로배구&lt;7R, NEC:PFU, 1게임, 26.11.28 (재)</title>
+    <sub-title lang="ko">이다현 출전&gt; 2026-2027 SV리그 일본여자프로배구&lt;7R, NEC:PFU, 1게임, 26.11.28</sub-title>
+    <desc lang="ko">이다현 출전&gt; 2026-2027 SV리그 일본여자프로배구&lt;7R, NEC:PFU, 1게임, 26.11.28 (재)
+부제 : 이다현 출전&gt; 2026-2027 SV리그 일본여자프로배구&lt;7R, NEC:PFU, 1게임, 26.11.28
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130160500 +0900" stop="20261130180000 +0900" channel="ENA SPORTS">
+    <title lang="ko">2026 데이비스컵 FINALS</title>
+    <sub-title lang="ko">결승, 이탈리아:스페인, 2단식, 26.11.29</sub-title>
+    <desc lang="ko">2026 데이비스컵 FINALS
+부제 : 결승, 이탈리아:스페인, 2단식, 26.11.29
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130180000 +0900" stop="20261130200000 +0900" channel="ENA SPORTS">
+    <title lang="ko">2026 데이비스컵 FINALS</title>
+    <sub-title lang="ko">결승, 이탈리아:스페인, 복식, 26.11.29</sub-title>
+    <desc lang="ko">2026 데이비스컵 FINALS
+부제 : 결승, 이탈리아:스페인, 복식, 26.11.29
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130200000 +0900" stop="20261130223000 +0900" channel="ENA SPORTS">
+    <title lang="ko">이다현 출전&gt; 2026-2027 SV리그 일본여자프로배구&lt;7R, NEC:PFU, 2게임, 26.11.29 (재)</title>
+    <sub-title lang="ko">이다현 출전&gt; 2026-2027 SV리그 일본여자프로배구&lt;7R, NEC:PFU, 2게임, 26.11.29</sub-title>
+    <desc lang="ko">이다현 출전&gt; 2026-2027 SV리그 일본여자프로배구&lt;7R, NEC:PFU, 2게임, 26.11.29 (재)
+부제 : 이다현 출전&gt; 2026-2027 SV리그 일본여자프로배구&lt;7R, NEC:PFU, 2게임, 26.11.29
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130223000 +0900" stop="20261201011000 +0900" channel="ENA SPORTS">
+    <title lang="ko">&lt;권순우 스페셜&gt; 2026 데이비스컵 FINALS&lt;8강, 대한민국:이탈리아, 2단식 2-3세트, 26.11...</title>
+    <desc lang="ko">&lt;권순우 스페셜&gt; 2026 데이비스컵 FINALS&lt;8강, 대한민국:이탈리아, 2단식 2-3세트, 26.11...
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201011000 +0900" stop="20261201032500 +0900" channel="ENA SPORTS">
     <title lang="ko">2026-2027 프리메이라리가</title>
     <sub-title lang="ko">12R, 포르투:스포르팅, 26.11.30</sub-title>
     <desc lang="ko">2026-2027 프리메이라리가
@@ -2484,76 +2553,11 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130142000 +0900" stop="20261130162000 +0900" channel="ENA SPORTS">
-    <title lang="ko">2026 데이비스컵 FINALS</title>
-    <sub-title lang="ko">결승, 26.11.29</sub-title>
-    <desc lang="ko">2026 데이비스컵 FINALS
-부제 : 결승, 26.11.29
-장르 : 스포츠
-등급 : 전체 관람가</desc>
-    <category lang="ko">스포츠</category>
-    <category lang="en">Sports</category>
-    <rating system="KR">
-      <value>전체 관람가</value>
-    </rating>
-  </programme>
-  <programme start="20261130162000 +0900" stop="20261130191000 +0900" channel="ENA SPORTS">
-    <title lang="ko">2026 데이비스컵 FINALS</title>
-    <sub-title lang="ko">결승, 26.11.29</sub-title>
-    <desc lang="ko">2026 데이비스컵 FINALS
-부제 : 결승, 26.11.29
-장르 : 스포츠
-등급 : 전체 관람가</desc>
-    <category lang="ko">스포츠</category>
-    <category lang="en">Sports</category>
-    <rating system="KR">
-      <value>전체 관람가</value>
-    </rating>
-  </programme>
-  <programme start="20261130191000 +0900" stop="20261130213000 +0900" channel="ENA SPORTS">
-    <title lang="ko">하나은행 K리그1 2026 FINAL</title>
-    <sub-title lang="ko">37R, 울산:전북, 26.11.29</sub-title>
-    <desc lang="ko">하나은행 K리그1 2026 FINAL
-부제 : 37R, 울산:전북, 26.11.29
-장르 : 스포츠
-등급 : 전체 관람가</desc>
-    <category lang="ko">스포츠</category>
-    <category lang="en">Sports</category>
-    <rating system="KR">
-      <value>전체 관람가</value>
-    </rating>
-  </programme>
-  <programme start="20261130213000 +0900" stop="20261201000000 +0900" channel="ENA SPORTS">
-    <title lang="ko">&lt;권순우 스페셜&gt; 2026 데이비스컵 FINALS&lt;8강, 대한민국:이탈리아, 2단식 2-3세트, 26.11...</title>
-    <desc lang="ko">&lt;권순우 스페셜&gt; 2026 데이비스컵 FINALS&lt;8강, 대한민국:이탈리아, 2단식 2-3세트, 26.11...
-장르 : 스포츠
-등급 : 전체 관람가</desc>
-    <category lang="ko">스포츠</category>
-    <category lang="en">Sports</category>
-    <rating system="KR">
-      <value>전체 관람가</value>
-    </rating>
-  </programme>
-  <programme start="20261201000000 +0900" stop="20261201021000 +0900" channel="ENA SPORTS">
-    <title lang="ko">2026-2027 프리메이라리가 (재)</title>
-    <sub-title lang="ko">12R, 포르투:스포르팅, 26.11.30</sub-title>
-    <desc lang="ko">2026-2027 프리메이라리가 (재)
-부제 : 12R, 포르투:스포르팅, 26.11.30
-방송 : 재방송
-장르 : 스포츠
-등급 : 전체 관람가</desc>
-    <category lang="ko">스포츠</category>
-    <category lang="en">Sports</category>
-    <previously-shown />
-    <rating system="KR">
-      <value>전체 관람가</value>
-    </rating>
-  </programme>
-  <programme start="20261201021000 +0900" stop="20261201053000 +0900" channel="ENA SPORTS">
+  <programme start="20261201032500 +0900" stop="20261201051500 +0900" channel="ENA SPORTS">
     <title lang="ko">2026 데이비스컵 FINALS (재)</title>
-    <sub-title lang="ko">결승, 26.11.29</sub-title>
+    <sub-title lang="ko">결승, 이탈리아:스페인, 2단식, 26.11.29</sub-title>
     <desc lang="ko">2026 데이비스컵 FINALS (재)
-부제 : 결승, 26.11.29
+부제 : 결승, 이탈리아:스페인, 2단식, 26.11.29
 방송 : 재방송
 장르 : 스포츠
 등급 : 전체 관람가</desc>
@@ -2564,11 +2568,11 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261201053000 +0900" stop="20261201074000 +0900" channel="ENA SPORTS">
-    <title lang="ko">2026-2027 프리메이라리가 (재)</title>
-    <sub-title lang="ko">12R, 마리티무:나시오날, 26.11.28</sub-title>
-    <desc lang="ko">2026-2027 프리메이라리가 (재)
-부제 : 12R, 마리티무:나시오날, 26.11.28
+  <programme start="20261201051500 +0900" stop="20261201074000 +0900" channel="ENA SPORTS">
+    <title lang="ko">2026 데이비스컵 FINALS (재)</title>
+    <sub-title lang="ko">결승, 이탈리아:스페인, 복식, 26.11.29</sub-title>
+    <desc lang="ko">2026 데이비스컵 FINALS (재)
+부제 : 결승, 이탈리아:스페인, 복식, 26.11.29
 방송 : 재방송
 장르 : 스포츠
 등급 : 전체 관람가</desc>
@@ -4451,7 +4455,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130050000 +0900" stop="20261130060000 +0900" channel="MBC Sports+">
+  <programme start="20261130050000 +0900" stop="20261130060600 +0900" channel="MBC Sports+">
     <title lang="ko">2024-2025 NH농협카드 LPBA 챔피언십 (재)</title>
     <sub-title lang="ko">8강, 김가영 : 임정숙</sub-title>
     <desc lang="ko">2024-2025 NH농협카드 LPBA 챔피언십 (재)
@@ -4466,7 +4470,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130060000 +0900" stop="20261130070000 +0900" channel="MBC Sports+">
+  <programme start="20261130060600 +0900" stop="20261130071000 +0900" channel="MBC Sports+">
     <title lang="ko">7전 8큐 (5회) (재)</title>
     <desc lang="ko">7전 8큐 (5회) (재)
 방송 : 재방송
@@ -4480,7 +4484,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130070000 +0900" stop="20261130080000 +0900" channel="MBC Sports+">
+  <programme start="20261130071000 +0900" stop="20261130081600 +0900" channel="MBC Sports+">
     <title lang="ko">7전 8큐 (6회) (재)</title>
     <desc lang="ko">7전 8큐 (6회) (재)
 방송 : 재방송
@@ -4494,7 +4498,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130080000 +0900" stop="20261130100000 +0900" channel="MBC Sports+">
+  <programme start="20261130081600 +0900" stop="20261130101600 +0900" channel="MBC Sports+">
     <title lang="ko">2026 신한 SOL KBO리그 플레이오프 (재)</title>
     <sub-title lang="ko">4차전, 삼성 : KIA</sub-title>
     <desc lang="ko">2026 신한 SOL KBO리그 플레이오프 (재)
@@ -4509,7 +4513,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130100000 +0900" stop="20261130130000 +0900" channel="MBC Sports+">
+  <programme start="20261130101600 +0900" stop="20261130130000 +0900" channel="MBC Sports+">
     <title lang="ko">2026 NFL</title>
     <sub-title lang="ko">라스베이거스 : 클리블랜드</sub-title>
     <desc lang="ko">2026 NFL
@@ -5649,7 +5653,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130040000 +0900" stop="20261130050000 +0900" channel="KBSN 스포츠">
+  <programme start="20261130040000 +0900" stop="20261130045500 +0900" channel="KBSN 스포츠">
     <title lang="ko">걸어서 세계속으로 트래블홀릭 (64회) (재)</title>
     <desc lang="ko">걸어서 세계속으로 트래블홀릭 (64회) (재)
 방송 : 재방송
@@ -5664,9 +5668,11 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130050000 +0900" stop="20261130060000 +0900" channel="KBSN 스포츠">
+  <programme start="20261130045500 +0900" stop="20261130060000 +0900" channel="KBSN 스포츠">
     <title lang="ko">한국인의 밥상 (285회) (재)</title>
+    <sub-title lang="ko">황무지에서 피어나다 헤이롱장성 고향밥상</sub-title>
     <desc lang="ko">한국인의 밥상 (285회) (재)
+부제 : 황무지에서 피어나다 헤이롱장성 고향밥상
 방송 : 재방송
 회차 : 285회
 장르 : 교양
@@ -5679,7 +5685,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130060000 +0900" stop="20261130080000 +0900" channel="KBSN 스포츠">
+  <programme start="20261130060000 +0900" stop="20261130074500 +0900" channel="KBSN 스포츠">
     <title lang="ko">HK흥국금융 26-27 V-리그 (재)</title>
     <sub-title lang="ko">삼성화재:현대캐피탈</sub-title>
     <desc lang="ko">HK흥국금융 26-27 V-리그 (재)
@@ -5694,7 +5700,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130080000 +0900" stop="20261130083000 +0900" channel="KBSN 스포츠">
+  <programme start="20261130074500 +0900" stop="20261130083500 +0900" channel="KBSN 스포츠">
     <title lang="ko">26-27 스페셜V (25회) (재)</title>
     <desc lang="ko">26-27 스페셜V (25회) (재)
 방송 : 재방송
@@ -5709,7 +5715,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130083000 +0900" stop="20261130103000 +0900" channel="KBSN 스포츠">
+  <programme start="20261130083500 +0900" stop="20261130102000 +0900" channel="KBSN 스포츠">
     <title lang="ko">HK흥국금융 26-27 V-리그 (재)</title>
     <sub-title lang="ko">SOOP:한국도로공사</sub-title>
     <desc lang="ko">HK흥국금융 26-27 V-리그 (재)
@@ -5724,20 +5730,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130103000 +0900" stop="20261130113000 +0900" channel="KBSN 스포츠">
-    <title lang="ko">2026 신한 SOL KBO리그 한국시리즈 하이라이트 (재)</title>
-    <desc lang="ko">2026 신한 SOL KBO리그 한국시리즈 하이라이트 (재)
-방송 : 재방송
-장르 : 스포츠
-등급 : 전체 관람가</desc>
-    <category lang="ko">스포츠</category>
-    <category lang="en">Sports</category>
-    <previously-shown />
-    <rating system="KR">
-      <value>전체 관람가</value>
-    </rating>
-  </programme>
-  <programme start="20261130113000 +0900" stop="20261130120000 +0900" channel="KBSN 스포츠">
+  <programme start="20261130102000 +0900" stop="20261130110000 +0900" channel="KBSN 스포츠">
     <title lang="ko">26-27 스페셜V 썰전 (1회) (재)</title>
     <desc lang="ko">26-27 스페셜V 썰전 (1회) (재)
 방송 : 재방송
@@ -5752,7 +5745,22 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130120000 +0900" stop="20261130130000 +0900" channel="KBSN 스포츠">
+  <programme start="20261130110000 +0900" stop="20261130115500 +0900" channel="KBSN 스포츠">
+    <title lang="ko">제107회 전국체육대회 하이라이트 (재)</title>
+    <sub-title lang="ko">피겨스케이팅 [프리]</sub-title>
+    <desc lang="ko">제107회 전국체육대회 하이라이트 (재)
+부제 : 피겨스케이팅 [프리]
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130115500 +0900" stop="20261130125500 +0900" channel="KBSN 스포츠">
     <title lang="ko">HK흥국금융 26-27 V-리그 최고의 경기 (4회)</title>
     <desc lang="ko">HK흥국금융 26-27 V-리그 최고의 경기 (4회)
 회차 : 4회
@@ -5765,7 +5773,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130130000 +0900" stop="20261130150000 +0900" channel="KBSN 스포츠">
+  <programme start="20261130125500 +0900" stop="20261130145500 +0900" channel="KBSN 스포츠">
     <title lang="ko">2026 UG금융서비스 족구 코리아 디비전 J1리그 하이라이트 (4회) (재)</title>
     <desc lang="ko">2026 UG금융서비스 족구 코리아 디비전 J1리그 하이라이트 (4회) (재)
 방송 : 재방송
@@ -5780,7 +5788,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130150000 +0900" stop="20261130165000 +0900" channel="KBSN 스포츠">
+  <programme start="20261130145500 +0900" stop="20261130164500 +0900" channel="KBSN 스포츠">
     <title lang="ko">HK흥국금융 26-27 V-리그 (재)</title>
     <sub-title lang="ko">삼성화재:현대캐피탈</sub-title>
     <desc lang="ko">HK흥국금융 26-27 V-리그 (재)
@@ -5795,7 +5803,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130165000 +0900" stop="20261130175000 +0900" channel="KBSN 스포츠">
+  <programme start="20261130164500 +0900" stop="20261130175000 +0900" channel="KBSN 스포츠">
     <title lang="ko">KB스타뱅킹 26-27 여자프로농구 하이라이트 (재)</title>
     <sub-title lang="ko">BNK썸:삼성생명</sub-title>
     <desc lang="ko">KB스타뱅킹 26-27 여자프로농구 하이라이트 (재)
@@ -5825,9 +5833,9 @@
   </programme>
   <programme start="20261130185000 +0900" stop="20261130210000 +0900" channel="KBSN 스포츠">
     <title lang="ko">KB스타뱅킹 26-27 여자프로농구</title>
-    <sub-title lang="ko">우리은행:신한은행</sub-title>
+    <sub-title lang="ko">우리은행:신한은행, 아산</sub-title>
     <desc lang="ko">KB스타뱅킹 26-27 여자프로농구
-부제 : 우리은행:신한은행
+부제 : 우리은행:신한은행, 아산
 장르 : 스포츠
 등급 : 전체 관람가</desc>
     <category lang="ko">스포츠</category>
@@ -5909,7 +5917,9 @@
   </programme>
   <programme start="20261201040000 +0900" stop="20261201050000 +0900" channel="KBSN 스포츠">
     <title lang="ko">걸어서 세계속으로 트래블홀릭 (65회) (재)</title>
+    <sub-title lang="ko">방글라데시 &amp; 인도</sub-title>
     <desc lang="ko">걸어서 세계속으로 트래블홀릭 (65회) (재)
+부제 : 방글라데시 &amp; 인도
 방송 : 재방송
 회차 : 65회
 장르 : 시사/다큐
@@ -6492,11 +6502,26 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130103000 +0900" stop="20261130120000 +0900" channel="SPOTV">
-    <title lang="ko">스포타임 풋볼 하이라이트</title>
-    <sub-title lang="ko">주간 H/L, 11월 4주차-2</sub-title>
-    <desc lang="ko">스포타임 풋볼 하이라이트
-부제 : 주간 H/L, 11월 4주차-2
+  <programme start="20261130103000 +0900" stop="20261130110000 +0900" channel="SPOTV">
+    <title lang="ko">스포타임 탁구 (재)</title>
+    <sub-title lang="ko">대한민국 2026 승리 특집</sub-title>
+    <desc lang="ko">스포타임 탁구 (재)
+부제 : 대한민국 2026 승리 특집
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130110000 +0900" stop="20261130130000 +0900" channel="SPOTV">
+    <title lang="ko">2026 ITTF 탁구 혼성 팀 월드컵</title>
+    <sub-title lang="ko">대한민국:영국</sub-title>
+    <desc lang="ko">2026 ITTF 탁구 혼성 팀 월드컵
+부제 : 대한민국:영국
 장르 : 스포츠
 등급 : 전체 관람가</desc>
     <category lang="ko">스포츠</category>
@@ -6505,11 +6530,11 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130120000 +0900" stop="20261130140000 +0900" channel="SPOTV">
+  <programme start="20261130130000 +0900" stop="20261130140000 +0900" channel="SPOTV">
     <title lang="ko">스포타임 야구랭킹쇼 (재)</title>
-    <sub-title lang="ko">MLB 이정후 명경기 TOP 10</sub-title>
+    <sub-title lang="ko">MLB 이정후 명경기</sub-title>
     <desc lang="ko">스포타임 야구랭킹쇼 (재)
-부제 : MLB 이정후 명경기 TOP 10
+부제 : MLB 이정후 명경기
 방송 : 재방송
 장르 : 스포츠
 등급 : 전체 관람가</desc>
@@ -6521,9 +6546,9 @@
     </rating>
   </programme>
   <programme start="20261130140000 +0900" stop="20261130160000 +0900" channel="SPOTV">
-    <title lang="ko">[손흥민 어제 경기] 2026 MLS 컵 플레이오프</title>
+    <title lang="ko">[손흥민 멀티골] 2026 MLS 컵 플레이오프</title>
     <sub-title lang="ko">1R 2차전, LAFC:세인트루이스</sub-title>
-    <desc lang="ko">[손흥민 어제 경기] 2026 MLS 컵 플레이오프
+    <desc lang="ko">[손흥민 멀티골] 2026 MLS 컵 플레이오프
 부제 : 1R 2차전, LAFC:세인트루이스
 장르 : 스포츠
 등급 : 전체 관람가</desc>
@@ -6588,8 +6613,10 @@
     </rating>
   </programme>
   <programme start="20261130233000 +0900" stop="20261201010000 +0900" channel="SPOTV">
-    <title lang="ko">2026 ITTF 탁구 혼성 팀 월드컵</title>
-    <desc lang="ko">2026 ITTF 탁구 혼성 팀 월드컵
+    <title lang="ko">[오늘 경기] 2026 ITTF 탁구 혼성 팀 월드컵</title>
+    <sub-title lang="ko">대한민국:영국</sub-title>
+    <desc lang="ko">[오늘 경기] 2026 ITTF 탁구 혼성 팀 월드컵
+부제 : 대한민국:영국
 장르 : 스포츠
 등급 : 전체 관람가</desc>
     <category lang="ko">스포츠</category>
@@ -6851,9 +6878,9 @@
     </rating>
   </programme>
   <programme start="20261202060000 +0900" stop="20261202070000 +0900" channel="SPOTV">
-    <title lang="ko">[임상철] 스포 타임머신 AI 리마스터드 축구 국가대표 특집 (재)</title>
+    <title lang="ko">[임상협] 스포 타임머신 AI 리마스터드 축구 국가대표 특집 (재)</title>
     <sub-title lang="ko">대한민국의 날개</sub-title>
-    <desc lang="ko">[임상철] 스포 타임머신 AI 리마스터드 축구 국가대표 특집 (재)
+    <desc lang="ko">[임상협] 스포 타임머신 AI 리마스터드 축구 국가대표 특집 (재)
 부제 : 대한민국의 날개
 방송 : 재방송
 장르 : 스포츠
@@ -7788,7 +7815,9 @@
   </programme>
   <programme start="20261130110000 +0900" stop="20261130130000 +0900" channel="SPOTV Prime2">
     <title lang="ko">[영어중계] 2026 ITTF 탁구 혼성 팀 월드컵</title>
+    <sub-title lang="ko">대한민국:영국</sub-title>
     <desc lang="ko">[영어중계] 2026 ITTF 탁구 혼성 팀 월드컵
+부제 : 대한민국:영국
 장르 : 스포츠
 등급 : 전체 관람가</desc>
     <category lang="ko">스포츠</category>
@@ -7799,7 +7828,9 @@
   </programme>
   <programme start="20261130130000 +0900" stop="20261130150000 +0900" channel="SPOTV Prime2">
     <title lang="ko">[영어중계] 2026 ITTF 탁구 혼성 팀 월드컵</title>
+    <sub-title lang="ko">프랑스:인도</sub-title>
     <desc lang="ko">[영어중계] 2026 ITTF 탁구 혼성 팀 월드컵
+부제 : 프랑스:인도
 장르 : 스포츠
 등급 : 전체 관람가</desc>
     <category lang="ko">스포츠</category>
@@ -8574,7 +8605,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130153000 +0900" stop="20261130173000 +0900" channel="SPOTV Prime">
+  <programme start="20261130153000 +0900" stop="20261130170000 +0900" channel="SPOTV Prime">
     <title lang="ko">[손흥민] 2026 메이저리그 사커 하이라이트 (재)</title>
     <sub-title lang="ko">LAFC vs 세인트루이스</sub-title>
     <desc lang="ko">[손흥민] 2026 메이저리그 사커 하이라이트 (재)
@@ -8589,9 +8620,11 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130173000 +0900" stop="20261130183000 +0900" channel="SPOTV Prime">
-    <title lang="ko">2026 BWF 배드민턴 코리아 오픈 하이라이트 (재)</title>
-    <desc lang="ko">2026 BWF 배드민턴 코리아 오픈 하이라이트 (재)
+  <programme start="20261130170000 +0900" stop="20261130183000 +0900" channel="SPOTV Prime">
+    <title lang="ko">2026 BWF 배드민턴 인디아 인터내셔널 (재)</title>
+    <sub-title lang="ko">한국 선수 하이라이트</sub-title>
+    <desc lang="ko">2026 BWF 배드민턴 인디아 인터내셔널 (재)
+부제 : 한국 선수 하이라이트
 방송 : 재방송
 장르 : 스포츠
 등급 : 전체 관람가</desc>
@@ -42822,11 +42855,11 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
     <title lang="ko">끊을 수 없는 인연 (21회)</title>
     <desc lang="ko">끊을 수 없는 인연 (21회)
 회차 : 21회
-장르 : 시사/다큐
+장르 : 드라마
 등급 : 15세 이상 관람가
 주인공들 간의 애정과 오해, 주변의 반대 등 시련 속에서도 운명적인 사랑과 인연의 힘을 그림</desc>
-    <category lang="ko">시사/다큐</category>
-    <category lang="en">Documentary</category>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
     <episode-num system="xmltv_ns">0.20.0/0</episode-num>
     <rating system="KR">
       <value>15세 이상 관람가</value>
@@ -42836,11 +42869,11 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
     <title lang="ko">끊을 수 없는 인연 (22회)</title>
     <desc lang="ko">끊을 수 없는 인연 (22회)
 회차 : 22회
-장르 : 시사/다큐
+장르 : 드라마
 등급 : 15세 이상 관람가
 주인공들 간의 애정과 오해, 주변의 반대 등 시련 속에서도 운명적인 사랑과 인연의 힘을 그림</desc>
-    <category lang="ko">시사/다큐</category>
-    <category lang="en">Documentary</category>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
     <episode-num system="xmltv_ns">0.21.0/0</episode-num>
     <rating system="KR">
       <value>15세 이상 관람가</value>
@@ -43064,11 +43097,11 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
     <title lang="ko">끊을 수 없는 인연 (23회)</title>
     <desc lang="ko">끊을 수 없는 인연 (23회)
 회차 : 23회
-장르 : 시사/다큐
+장르 : 드라마
 등급 : 15세 이상 관람가
 주인공들 간의 애정과 오해, 주변의 반대 등 시련 속에서도 운명적인 사랑과 인연의 힘을 그림</desc>
-    <category lang="ko">시사/다큐</category>
-    <category lang="en">Documentary</category>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
     <episode-num system="xmltv_ns">0.22.0/0</episode-num>
     <rating system="KR">
       <value>15세 이상 관람가</value>
@@ -43078,11 +43111,11 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
     <title lang="ko">끊을 수 없는 인연 (24회)</title>
     <desc lang="ko">끊을 수 없는 인연 (24회)
 회차 : 24회
-장르 : 시사/다큐
+장르 : 드라마
 등급 : 15세 이상 관람가
 주인공들 간의 애정과 오해, 주변의 반대 등 시련 속에서도 운명적인 사랑과 인연의 힘을 그림</desc>
-    <category lang="ko">시사/다큐</category>
-    <category lang="en">Documentary</category>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
     <episode-num system="xmltv_ns">0.23.0/0</episode-num>
     <rating system="KR">
       <value>15세 이상 관람가</value>
@@ -43332,11 +43365,11 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
     <title lang="ko">끊을 수 없는 인연 (25회)</title>
     <desc lang="ko">끊을 수 없는 인연 (25회)
 회차 : 25회
-장르 : 시사/다큐
+장르 : 드라마
 등급 : 15세 이상 관람가
 주인공들 간의 애정과 오해, 주변의 반대 등 시련 속에서도 운명적인 사랑과 인연의 힘을 그림</desc>
-    <category lang="ko">시사/다큐</category>
-    <category lang="en">Documentary</category>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
     <episode-num system="xmltv_ns">0.24.0/0</episode-num>
     <rating system="KR">
       <value>15세 이상 관람가</value>
@@ -43346,11 +43379,11 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
     <title lang="ko">끊을 수 없는 인연 (26회)</title>
     <desc lang="ko">끊을 수 없는 인연 (26회)
 회차 : 26회
-장르 : 시사/다큐
+장르 : 드라마
 등급 : 15세 이상 관람가
 주인공들 간의 애정과 오해, 주변의 반대 등 시련 속에서도 운명적인 사랑과 인연의 힘을 그림</desc>
-    <category lang="ko">시사/다큐</category>
-    <category lang="en">Documentary</category>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
     <episode-num system="xmltv_ns">0.25.0/0</episode-num>
     <rating system="KR">
       <value>15세 이상 관람가</value>
@@ -46374,7 +46407,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130085000 +0900" stop="20261130093000 +0900" channel="CNTV">
+  <programme start="20261130085000 +0900" stop="20261130093500 +0900" channel="CNTV">
     <title lang="ko">미스터리추적쇼: 신장개업 (12회)</title>
     <desc lang="ko">미스터리추적쇼: 신장개업 (12회)
 회차 : 12회
@@ -46386,7 +46419,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130093000 +0900" stop="20261130105000 +0900" channel="CNTV">
+  <programme start="20261130093500 +0900" stop="20261130105500 +0900" channel="CNTV">
     <title lang="ko">문무 (5회) (재)</title>
     <desc lang="ko">문무 (5회) (재)
 방송 : 재방송
@@ -46401,7 +46434,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130105000 +0900" stop="20261130121000 +0900" channel="CNTV">
+  <programme start="20261130105500 +0900" stop="20261130122000 +0900" channel="CNTV">
     <title lang="ko">문무 (6회) (재)</title>
     <desc lang="ko">문무 (6회) (재)
 방송 : 재방송
@@ -46416,7 +46449,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130121000 +0900" stop="20261130133000 +0900" channel="CNTV">
+  <programme start="20261130122000 +0900" stop="20261130134000 +0900" channel="CNTV">
     <title lang="ko">야인시대 (71회)</title>
     <desc lang="ko">야인시대 (71회)
 회차 : 71회
@@ -46429,7 +46462,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130133000 +0900" stop="20261130145000 +0900" channel="CNTV">
+  <programme start="20261130134000 +0900" stop="20261130145500 +0900" channel="CNTV">
     <title lang="ko">야인시대 (72회)</title>
     <desc lang="ko">야인시대 (72회)
 회차 : 72회
@@ -46442,7 +46475,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130145000 +0900" stop="20261130161000 +0900" channel="CNTV">
+  <programme start="20261130145500 +0900" stop="20261130162000 +0900" channel="CNTV">
     <title lang="ko">모범택시 (11회)</title>
     <desc lang="ko">모범택시 (11회)
 회차 : 11회
@@ -46455,7 +46488,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130161000 +0900" stop="20261130173000 +0900" channel="CNTV">
+  <programme start="20261130162000 +0900" stop="20261130174000 +0900" channel="CNTV">
     <title lang="ko">모범택시 (12회)</title>
     <desc lang="ko">모범택시 (12회)
 회차 : 12회
@@ -46468,7 +46501,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130173000 +0900" stop="20261130185000 +0900" channel="CNTV">
+  <programme start="20261130174000 +0900" stop="20261130185500 +0900" channel="CNTV">
     <title lang="ko">나는 자연인이다 (540회)</title>
     <desc lang="ko">나는 자연인이다 (540회)
 회차 : 540회
@@ -46481,7 +46514,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130185000 +0900" stop="20261130201000 +0900" channel="CNTV">
+  <programme start="20261130185500 +0900" stop="20261130201000 +0900" channel="CNTV">
     <title lang="ko">문무 (5회) (재)</title>
     <desc lang="ko">문무 (5회) (재)
 방송 : 재방송
@@ -46511,7 +46544,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130213000 +0900" stop="20261130225000 +0900" channel="CNTV">
+  <programme start="20261130213000 +0900" stop="20261130225500 +0900" channel="CNTV">
     <title lang="ko">모범택시 (11회) (재)</title>
     <desc lang="ko">모범택시 (11회) (재)
 방송 : 재방송
@@ -46526,7 +46559,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261130225000 +0900" stop="20261201001000 +0900" channel="CNTV">
+  <programme start="20261130225500 +0900" stop="20261201001000 +0900" channel="CNTV">
     <title lang="ko">모범택시 (12회) (재)</title>
     <desc lang="ko">모범택시 (12회) (재)
 방송 : 재방송
@@ -46571,7 +46604,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261201024000 +0900" stop="20261201034000 +0900" channel="CNTV">
+  <programme start="20261201024000 +0900" stop="20261201035000 +0900" channel="CNTV">
     <title lang="ko">김석훈의 어!여기봐라 (10회)</title>
     <desc lang="ko">김석훈의 어!여기봐라 (10회)
 회차 : 10회
@@ -46583,7 +46616,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261201034000 +0900" stop="20261201043000 +0900" channel="CNTV">
+  <programme start="20261201035000 +0900" stop="20261201044000 +0900" channel="CNTV">
     <title lang="ko">현서2 (14회)</title>
     <sub-title lang="ko">최종회</sub-title>
     <desc lang="ko">현서2 (14회)
@@ -46598,7 +46631,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261201043000 +0900" stop="20261201052000 +0900" channel="CNTV">
+  <programme start="20261201044000 +0900" stop="20261201052000 +0900" channel="CNTV">
     <title lang="ko">트립 인 코리아 시즌5 (56회)</title>
     <desc lang="ko">트립 인 코리아 시즌5 (56회)
 회차 : 56회
@@ -53446,10 +53479,9 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
     <desc lang="ko">짐쌀라비움 (1회) (재)
 방송 : 재방송
 회차 : 1회
-장르 : 드라마
+장르 : 예능
 등급 : 15세 이상 관람가</desc>
-    <category lang="ko">드라마</category>
-    <category lang="en">Movie / Drama</category>
+    <category lang="ko">예능</category>
     <episode-num system="xmltv_ns">0.0.0/0</episode-num>
     <previously-shown />
     <rating system="KR">
@@ -53661,10 +53693,9 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
     <desc lang="ko">짐쌀라비움 (2회) (재)
 방송 : 재방송
 회차 : 2회
-장르 : 드라마
+장르 : 예능
 등급 : 15세 이상 관람가</desc>
-    <category lang="ko">드라마</category>
-    <category lang="en">Movie / Drama</category>
+    <category lang="ko">예능</category>
     <episode-num system="xmltv_ns">0.1.0/0</episode-num>
     <previously-shown />
     <rating system="KR">
@@ -53676,10 +53707,9 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
     <desc lang="ko">짐쌀라비움 (3회) (재)
 방송 : 재방송
 회차 : 3회
-장르 : 드라마
+장르 : 예능
 등급 : 15세 이상 관람가</desc>
-    <category lang="ko">드라마</category>
-    <category lang="en">Movie / Drama</category>
+    <category lang="ko">예능</category>
     <episode-num system="xmltv_ns">0.2.0/0</episode-num>
     <previously-shown />
     <rating system="KR">
@@ -53893,10 +53923,9 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
     <desc lang="ko">짐쌀라비움 (4회) (재)
 방송 : 재방송
 회차 : 4회
-장르 : 드라마
+장르 : 예능
 등급 : 15세 이상 관람가</desc>
-    <category lang="ko">드라마</category>
-    <category lang="en">Movie / Drama</category>
+    <category lang="ko">예능</category>
     <episode-num system="xmltv_ns">0.3.0/0</episode-num>
     <previously-shown />
     <rating system="KR">
@@ -54959,7 +54988,7 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-<programme start="20261130000000 +0900" stop="20261130010000 +0900" channel="OBSW.kr">
+  <programme start="20261130000000 +0900" stop="20261130010000 +0900" channel="OBSW.kr">
     <title lang="ko">코미디극장&lt;만수동1970's&gt; (12회) (재)</title>
     <desc lang="ko">코미디극장&lt;만수동1970's&gt; (12회) (재)
 방송 : 재방송
