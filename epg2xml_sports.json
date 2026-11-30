@@ -403,6 +403,11 @@
         "No": "115",
         "ServiceId": "288",
         "Category": "연예/오락"
+      },
+      {
+        "ServiceId": "423",
+        "Id": "OBSW.kr",
+        "Name": "OBSW"
       }
     ]
   },

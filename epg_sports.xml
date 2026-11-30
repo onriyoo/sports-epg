@@ -454,6 +454,13 @@
     <display-name>115 ENA STORY</display-name>
     <display-name>115 SK</display-name>
   </channel>
+  <channel id="OBSW.kr">
+    <display-name>OBSW</display-name>
+    <display-name>SK</display-name>
+    <display-name>246</display-name>
+    <display-name>246 OBSW</display-name>
+    <display-name>246 SK</display-name>
+  </channel>
   <programme start="20261130012000 +0900" stop="20261130022000 +0900" channel="JTBC SPORTS">
     <title lang="ko">하나은행 K리그1 2026 매치 리뷰 (96회) (재)</title>
     <sub-title lang="ko">인천 VS 강원</sub-title>
@@ -54950,6 +54957,1221 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
     <episode-num system="xmltv_ns">0.5.0/0</episode-num>
     <rating system="KR">
       <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+<programme start="20261130000000 +0900" stop="20261130010000 +0900" channel="OBSW.kr">
+    <title lang="ko">코미디극장&lt;만수동1970's&gt; (12회) (재)</title>
+    <desc lang="ko">코미디극장&lt;만수동1970's&gt; (12회) (재)
+방송 : 재방송
+회차 : 12회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="xmltv_ns">0.11.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130010000 +0900" stop="20261130020000 +0900" channel="OBSW.kr">
+    <title lang="ko">전설의 시대 (11회) (재)</title>
+    <desc lang="ko">전설의 시대 (11회) (재)
+방송 : 재방송
+회차 : 11회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.10.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130020000 +0900" stop="20261130030000 +0900" channel="OBSW.kr">
+    <title lang="ko">전설의 시대 (12회) (재)</title>
+    <desc lang="ko">전설의 시대 (12회) (재)
+방송 : 재방송
+회차 : 12회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.11.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130030000 +0900" stop="20261130040000 +0900" channel="OBSW.kr">
+    <title lang="ko">전기현의 씨네뮤직 (8회)</title>
+    <desc lang="ko">전기현의 씨네뮤직 (8회)
+회차 : 8회
+장르 : 음악
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">음악</category>
+    <category lang="en">Music / Ballet / Dance</category>
+    <episode-num system="xmltv_ns">0.7.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130040000 +0900" stop="20261130050000 +0900" channel="OBSW.kr">
+    <title lang="ko">전기현의 씨네뮤직 (9회)</title>
+    <desc lang="ko">전기현의 씨네뮤직 (9회)
+회차 : 9회
+장르 : 음악
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">음악</category>
+    <category lang="en">Music / Ballet / Dance</category>
+    <episode-num system="xmltv_ns">0.8.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130050000 +0900" stop="20261130060000 +0900" channel="OBSW.kr">
+    <title lang="ko">전기현의 씨네뮤직 (10회)</title>
+    <desc lang="ko">전기현의 씨네뮤직 (10회)
+회차 : 10회
+장르 : 음악
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">음악</category>
+    <category lang="en">Music / Ballet / Dance</category>
+    <episode-num system="xmltv_ns">0.9.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130060000 +0900" stop="20261130070000 +0900" channel="OBSW.kr">
+    <title lang="ko">건강 버라이어티 &lt;올리브&gt; (54회) (재)</title>
+    <desc lang="ko">건강 버라이어티 &lt;올리브&gt; (54회) (재)
+방송 : 재방송
+회차 : 54회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.53.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130070000 +0900" stop="20261130073000 +0900" channel="OBSW.kr">
+    <title lang="ko">굿모닝 백세생활 (16회) (재)</title>
+    <desc lang="ko">굿모닝 백세생활 (16회) (재)
+방송 : 재방송
+회차 : 16회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.15.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130073000 +0900" stop="20261130080000 +0900" channel="OBSW.kr">
+    <title lang="ko">독특한 연예 뉴스 (4617회)</title>
+    <desc lang="ko">독특한 연예 뉴스 (4617회)
+회차 : 4617회
+장르 : 예능
+등급 : 15세 이상 관람가
+연예인들의 독한 연예정보를 밝혀주는 독특한 연예뉴스</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="xmltv_ns">0.4616.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130080000 +0900" stop="20261130090000 +0900" channel="OBSW.kr">
+    <title lang="ko">멜로다큐 &lt;가족&gt; (72회)</title>
+    <desc lang="ko">멜로다큐 &lt;가족&gt; (72회)
+회차 : 72회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.71.0/0</episode-num>
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130090000 +0900" stop="20261130100000 +0900" channel="OBSW.kr">
+    <title lang="ko">멜로다큐 &lt;가족&gt; (73회)</title>
+    <desc lang="ko">멜로다큐 &lt;가족&gt; (73회)
+회차 : 73회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.72.0/0</episode-num>
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130100000 +0900" stop="20261130104000 +0900" channel="OBSW.kr">
+    <title lang="ko">역전의 부자농부 (16회)</title>
+    <desc lang="ko">역전의 부자농부 (16회)
+회차 : 16회
+장르 : 시사/다큐
+등급 : 전체 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.15.0/0</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130104000 +0900" stop="20261130110000 +0900" channel="OBSW.kr">
+    <title lang="ko">잇츠리얼코리아 (5회) (재)</title>
+    <desc lang="ko">잇츠리얼코리아 (5회) (재)
+방송 : 재방송
+회차 : 5회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.4.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130110000 +0900" stop="20261130120000 +0900" channel="OBSW.kr">
+    <title lang="ko">전국가요 스타쇼 시즌3 (293회)</title>
+    <desc lang="ko">전국가요 스타쇼 시즌3 (293회)
+회차 : 293회
+장르 : 음악
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">음악</category>
+    <category lang="en">Music / Ballet / Dance</category>
+    <episode-num system="xmltv_ns">0.292.0/0</episode-num>
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130120000 +0900" stop="20261130125000 +0900" channel="OBSW.kr">
+    <title lang="ko">오지:객 (41회) (재)</title>
+    <desc lang="ko">오지:객 (41회) (재)
+방송 : 재방송
+회차 : 41회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.40.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130125000 +0900" stop="20261130130000 +0900" channel="OBSW.kr">
+    <title lang="ko">행복한 건강식탁 (6회) (재)</title>
+    <desc lang="ko">행복한 건강식탁 (6회) (재)
+방송 : 재방송
+회차 : 6회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.5.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130130000 +0900" stop="20261130140000 +0900" channel="OBSW.kr">
+    <title lang="ko">즐겁게 삽시다 (323회)</title>
+    <desc lang="ko">즐겁게 삽시다 (323회)
+회차 : 323회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.322.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130140000 +0900" stop="20261130150000 +0900" channel="OBSW.kr">
+    <title lang="ko">건강 버라이어티 &lt;올리브&gt; (105회)</title>
+    <desc lang="ko">건강 버라이어티 &lt;올리브&gt; (105회)
+회차 : 105회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.104.0/0</episode-num>
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130150000 +0900" stop="20261130160000 +0900" channel="OBSW.kr">
+    <title lang="ko">시니어의 봄 (8회) (재)</title>
+    <desc lang="ko">시니어의 봄 (8회) (재)
+방송 : 재방송
+회차 : 8회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.7.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130160000 +0900" stop="20261130170000 +0900" channel="OBSW.kr">
+    <title lang="ko">퓨전사극시트콤 오포졸 (7회)</title>
+    <desc lang="ko">퓨전사극시트콤 오포졸 (7회)
+회차 : 7회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="xmltv_ns">0.6.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130170000 +0900" stop="20261130180000 +0900" channel="OBSW.kr">
+    <title lang="ko">해피 라이프 (48회)</title>
+    <desc lang="ko">해피 라이프 (48회)
+회차 : 48회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.47.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130180000 +0900" stop="20261130190000 +0900" channel="OBSW.kr">
+    <title lang="ko">토크쇼 김미화의 단짝 (20회) (재)</title>
+    <desc lang="ko">토크쇼 김미화의 단짝 (20회) (재)
+방송 : 재방송
+회차 : 20회
+장르 : 예능
+등급 : 전체 관람가
+거실을 배경으로 한 아늑한 공간에서 특별한 손님과 차 한 잔을 나누며 진솔하게 이야기를 풀어가는 저...</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="xmltv_ns">0.19.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130190000 +0900" stop="20261130194000 +0900" channel="OBSW.kr">
+    <title lang="ko">세계오지탐험 역마살 로드 (6회) (재)</title>
+    <desc lang="ko">세계오지탐험 역마살 로드 (6회) (재)
+방송 : 재방송
+회차 : 6회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.5.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130194000 +0900" stop="20261130202000 +0900" channel="OBSW.kr">
+    <title lang="ko">AI 주식회사 (5회) (재)</title>
+    <desc lang="ko">AI 주식회사 (5회) (재)
+방송 : 재방송
+회차 : 5회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.4.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130202000 +0900" stop="20261130204000 +0900" channel="OBSW.kr">
+    <title lang="ko">잇츠리얼코리아 (5회) (재)</title>
+    <desc lang="ko">잇츠리얼코리아 (5회) (재)
+방송 : 재방송
+회차 : 5회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.4.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130204000 +0900" stop="20261130220000 +0900" channel="OBSW.kr">
+    <title lang="ko">인생법정 이것은 실화다 (59회)</title>
+    <desc lang="ko">인생법정 이것은 실화다 (59회)
+회차 : 59회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.58.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130220000 +0900" stop="20261130230000 +0900" channel="OBSW.kr">
+    <title lang="ko">코미디극장&lt;만수동1970's&gt; (13회)</title>
+    <desc lang="ko">코미디극장&lt;만수동1970's&gt; (13회)
+회차 : 13회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="xmltv_ns">0.12.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130230000 +0900" stop="20261201000000 +0900" channel="OBSW.kr">
+    <title lang="ko">코미디극장&lt;만수동1970's&gt; (14회)</title>
+    <desc lang="ko">코미디극장&lt;만수동1970's&gt; (14회)
+회차 : 14회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="xmltv_ns">0.13.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201000000 +0900" stop="20261201010000 +0900" channel="OBSW.kr">
+    <title lang="ko">휴먼다큐 마냥 이쁜 우리맘 (42회) (재)</title>
+    <desc lang="ko">휴먼다큐 마냥 이쁜 우리맘 (42회) (재)
+방송 : 재방송
+회차 : 42회
+장르 : 시사/다큐
+등급 : 전체 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.41.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201010000 +0900" stop="20261201015000 +0900" channel="OBSW.kr">
+    <title lang="ko">오지:객 (2회) (재)</title>
+    <desc lang="ko">오지:객 (2회) (재)
+방송 : 재방송
+회차 : 2회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.1.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201015000 +0900" stop="20261201020000 +0900" channel="OBSW.kr">
+    <title lang="ko">정말로 (3회) (재)</title>
+    <desc lang="ko">정말로 (3회) (재)
+방송 : 재방송
+회차 : 3회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.2.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201020000 +0900" stop="20261201025000 +0900" channel="OBSW.kr">
+    <title lang="ko">오지:객 (3회) (재)</title>
+    <desc lang="ko">오지:객 (3회) (재)
+방송 : 재방송
+회차 : 3회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.2.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201025000 +0900" stop="20261201030000 +0900" channel="OBSW.kr">
+    <title lang="ko">행복한 건강식탁 (1회) (재)</title>
+    <desc lang="ko">행복한 건강식탁 (1회) (재)
+방송 : 재방송
+회차 : 1회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.0.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201030000 +0900" stop="20261201040000 +0900" channel="OBSW.kr">
+    <title lang="ko">멜로다큐 &lt;가족&gt; (146회) (재)</title>
+    <desc lang="ko">멜로다큐 &lt;가족&gt; (146회) (재)
+방송 : 재방송
+회차 : 146회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.145.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201040000 +0900" stop="20261201050000 +0900" channel="OBSW.kr">
+    <title lang="ko">멜로다큐 &lt;가족&gt; (147회) (재)</title>
+    <desc lang="ko">멜로다큐 &lt;가족&gt; (147회) (재)
+방송 : 재방송
+회차 : 147회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.146.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201050000 +0900" stop="20261201060000 +0900" channel="OBSW.kr">
+    <title lang="ko">OBS W 스페셜 (1559회)</title>
+    <desc lang="ko">OBS W 스페셜 (1559회)
+회차 : 1559회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.1558.0/0</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201060000 +0900" stop="20261201070000 +0900" channel="OBSW.kr">
+    <title lang="ko">건강 버라이어티 &lt;올리브&gt; (56회) (재)</title>
+    <desc lang="ko">건강 버라이어티 &lt;올리브&gt; (56회) (재)
+방송 : 재방송
+회차 : 56회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.55.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201070000 +0900" stop="20261201073000 +0900" channel="OBSW.kr">
+    <title lang="ko">굿모닝 백세생활 (17회) (재)</title>
+    <desc lang="ko">굿모닝 백세생활 (17회) (재)
+방송 : 재방송
+회차 : 17회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.16.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201073000 +0900" stop="20261201080000 +0900" channel="OBSW.kr">
+    <title lang="ko">독특한 연예 뉴스 (4618회)</title>
+    <desc lang="ko">독특한 연예 뉴스 (4618회)
+회차 : 4618회
+장르 : 예능
+등급 : 15세 이상 관람가
+연예인들의 독한 연예정보를 밝혀주는 독특한 연예뉴스</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="xmltv_ns">0.4617.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201080000 +0900" stop="20261201090000 +0900" channel="OBSW.kr">
+    <title lang="ko">멜로다큐 &lt;가족&gt; (74회)</title>
+    <desc lang="ko">멜로다큐 &lt;가족&gt; (74회)
+회차 : 74회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.73.0/0</episode-num>
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201090000 +0900" stop="20261201100000 +0900" channel="OBSW.kr">
+    <title lang="ko">멜로다큐 &lt;가족&gt; (75회)</title>
+    <desc lang="ko">멜로다큐 &lt;가족&gt; (75회)
+회차 : 75회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.74.0/0</episode-num>
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201100000 +0900" stop="20261201104000 +0900" channel="OBSW.kr">
+    <title lang="ko">역전의 부자농부 (17회)</title>
+    <desc lang="ko">역전의 부자농부 (17회)
+회차 : 17회
+장르 : 시사/다큐
+등급 : 전체 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.16.0/0</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201104000 +0900" stop="20261201110000 +0900" channel="OBSW.kr">
+    <title lang="ko">잇츠리얼코리아 (6회) (재)</title>
+    <desc lang="ko">잇츠리얼코리아 (6회) (재)
+방송 : 재방송
+회차 : 6회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.5.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201110000 +0900" stop="20261201120000 +0900" channel="OBSW.kr">
+    <title lang="ko">김원효 심진화의 반려탐구생활 (4회)</title>
+    <desc lang="ko">김원효 심진화의 반려탐구생활 (4회)
+회차 : 4회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.3.0/0</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201120000 +0900" stop="20261201125000 +0900" channel="OBSW.kr">
+    <title lang="ko">오지:객 (42회) (재)</title>
+    <desc lang="ko">오지:객 (42회) (재)
+방송 : 재방송
+회차 : 42회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.41.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201125000 +0900" stop="20261201130000 +0900" channel="OBSW.kr">
+    <title lang="ko">행복한 건강식탁 (7회) (재)</title>
+    <desc lang="ko">행복한 건강식탁 (7회) (재)
+방송 : 재방송
+회차 : 7회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.6.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201130000 +0900" stop="20261201140000 +0900" channel="OBSW.kr">
+    <title lang="ko">즐겁게 삽시다 (324회)</title>
+    <desc lang="ko">즐겁게 삽시다 (324회)
+회차 : 324회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.323.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201140000 +0900" stop="20261201150000 +0900" channel="OBSW.kr">
+    <title lang="ko">건강 버라이어티 &lt;올리브&gt; (106회)</title>
+    <desc lang="ko">건강 버라이어티 &lt;올리브&gt; (106회)
+회차 : 106회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.105.0/0</episode-num>
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201150000 +0900" stop="20261201160000 +0900" channel="OBSW.kr">
+    <title lang="ko">시니어의 봄 (9회) (재)</title>
+    <desc lang="ko">시니어의 봄 (9회) (재)
+방송 : 재방송
+회차 : 9회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.8.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201160000 +0900" stop="20261201170000 +0900" channel="OBSW.kr">
+    <title lang="ko">퓨전사극시트콤 오포졸 (8회)</title>
+    <desc lang="ko">퓨전사극시트콤 오포졸 (8회)
+회차 : 8회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="xmltv_ns">0.7.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201170000 +0900" stop="20261201180000 +0900" channel="OBSW.kr">
+    <title lang="ko">해피 라이프 (48회) (재)</title>
+    <desc lang="ko">해피 라이프 (48회) (재)
+방송 : 재방송
+회차 : 48회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.47.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201180000 +0900" stop="20261201190000 +0900" channel="OBSW.kr">
+    <title lang="ko">토크쇼 김미화의 단짝 (21회)</title>
+    <desc lang="ko">토크쇼 김미화의 단짝 (21회)
+회차 : 21회
+장르 : 예능
+등급 : 전체 관람가
+거실을 배경으로 한 아늑한 공간에서 특별한 손님과 차 한 잔을 나누며 진솔하게 이야기를 풀어가는 저...</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="xmltv_ns">0.20.0/0</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201190000 +0900" stop="20261201195000 +0900" channel="OBSW.kr">
+    <title lang="ko">오지:객 (50회) (재)</title>
+    <desc lang="ko">오지:객 (50회) (재)
+방송 : 재방송
+회차 : 50회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.49.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201195000 +0900" stop="20261201204000 +0900" channel="OBSW.kr">
+    <title lang="ko">오지:객 (51회) (재)</title>
+    <desc lang="ko">오지:객 (51회) (재)
+방송 : 재방송
+회차 : 51회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.50.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201204000 +0900" stop="20261201220000 +0900" channel="OBSW.kr">
+    <title lang="ko">인생법정 이것은 실화다 (60회)</title>
+    <desc lang="ko">인생법정 이것은 실화다 (60회)
+회차 : 60회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.59.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201220000 +0900" stop="20261201230000 +0900" channel="OBSW.kr">
+    <title lang="ko">멜로다큐 가족 (52회) (재)</title>
+    <desc lang="ko">멜로다큐 가족 (52회) (재)
+방송 : 재방송
+회차 : 52회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.51.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201230000 +0900" stop="20261202000000 +0900" channel="OBSW.kr">
+    <title lang="ko">전국가요 스타쇼 시즌3 (293회) (재)</title>
+    <desc lang="ko">전국가요 스타쇼 시즌3 (293회) (재)
+방송 : 재방송
+회차 : 293회
+장르 : 음악
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">음악</category>
+    <category lang="en">Music / Ballet / Dance</category>
+    <episode-num system="xmltv_ns">0.292.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202000000 +0900" stop="20261202010000 +0900" channel="OBSW.kr">
+    <title lang="ko">휴먼다큐 마냥 이쁜 우리맘 (43회) (재)</title>
+    <desc lang="ko">휴먼다큐 마냥 이쁜 우리맘 (43회) (재)
+방송 : 재방송
+회차 : 43회
+장르 : 시사/다큐
+등급 : 전체 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.42.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202010000 +0900" stop="20261202015000 +0900" channel="OBSW.kr">
+    <title lang="ko">오지:객 (4회) (재)</title>
+    <desc lang="ko">오지:객 (4회) (재)
+방송 : 재방송
+회차 : 4회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.3.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202015000 +0900" stop="20261202020000 +0900" channel="OBSW.kr">
+    <title lang="ko">정말로 (4회) (재)</title>
+    <desc lang="ko">정말로 (4회) (재)
+방송 : 재방송
+회차 : 4회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.3.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202020000 +0900" stop="20261202025000 +0900" channel="OBSW.kr">
+    <title lang="ko">오지:객 (5회) (재)</title>
+    <desc lang="ko">오지:객 (5회) (재)
+방송 : 재방송
+회차 : 5회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.4.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202025000 +0900" stop="20261202030000 +0900" channel="OBSW.kr">
+    <title lang="ko">행복한 건강식탁 (2회) (재)</title>
+    <desc lang="ko">행복한 건강식탁 (2회) (재)
+방송 : 재방송
+회차 : 2회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.1.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202030000 +0900" stop="20261202040000 +0900" channel="OBSW.kr">
+    <title lang="ko">멜로다큐 &lt;가족&gt; (148회) (재)</title>
+    <desc lang="ko">멜로다큐 &lt;가족&gt; (148회) (재)
+방송 : 재방송
+회차 : 148회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.147.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202040000 +0900" stop="20261202050000 +0900" channel="OBSW.kr">
+    <title lang="ko">멜로다큐 &lt;가족&gt; (149회) (재)</title>
+    <desc lang="ko">멜로다큐 &lt;가족&gt; (149회) (재)
+방송 : 재방송
+회차 : 149회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.148.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202050000 +0900" stop="20261202060000 +0900" channel="OBSW.kr">
+    <title lang="ko">OBS W 스페셜 (1560회)</title>
+    <desc lang="ko">OBS W 스페셜 (1560회)
+회차 : 1560회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.1559.0/0</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202060000 +0900" stop="20261202070000 +0900" channel="OBSW.kr">
+    <title lang="ko">건강 버라이어티 &lt;올리브&gt; (57회) (재)</title>
+    <desc lang="ko">건강 버라이어티 &lt;올리브&gt; (57회) (재)
+방송 : 재방송
+회차 : 57회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.56.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202070000 +0900" stop="20261202073000 +0900" channel="OBSW.kr">
+    <title lang="ko">굿모닝 백세생활 (18회) (재)</title>
+    <desc lang="ko">굿모닝 백세생활 (18회) (재)
+방송 : 재방송
+회차 : 18회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.17.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202073000 +0900" stop="20261202080000 +0900" channel="OBSW.kr">
+    <title lang="ko">독특한 연예 뉴스 (4619회)</title>
+    <desc lang="ko">독특한 연예 뉴스 (4619회)
+회차 : 4619회
+장르 : 예능
+등급 : 15세 이상 관람가
+연예인들의 독한 연예정보를 밝혀주는 독특한 연예뉴스</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="xmltv_ns">0.4618.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202080000 +0900" stop="20261202090000 +0900" channel="OBSW.kr">
+    <title lang="ko">멜로다큐 &lt;가족&gt; (76회)</title>
+    <desc lang="ko">멜로다큐 &lt;가족&gt; (76회)
+회차 : 76회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.75.0/0</episode-num>
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202090000 +0900" stop="20261202100000 +0900" channel="OBSW.kr">
+    <title lang="ko">멜로다큐 &lt;가족&gt; (77회)</title>
+    <desc lang="ko">멜로다큐 &lt;가족&gt; (77회)
+회차 : 77회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.76.0/0</episode-num>
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202100000 +0900" stop="20261202104000 +0900" channel="OBSW.kr">
+    <title lang="ko">역전의 부자농부 (18회)</title>
+    <desc lang="ko">역전의 부자농부 (18회)
+회차 : 18회
+장르 : 시사/다큐
+등급 : 전체 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.17.0/0</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202104000 +0900" stop="20261202110000 +0900" channel="OBSW.kr">
+    <title lang="ko">섬셰프의 맛있는 섬 (7회)</title>
+    <desc lang="ko">섬셰프의 맛있는 섬 (7회)
+회차 : 7회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.6.0/0</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202110000 +0900" stop="20261202120000 +0900" channel="OBSW.kr">
+    <title lang="ko">전국가요 스타쇼 시즌3 (293회) (재)</title>
+    <desc lang="ko">전국가요 스타쇼 시즌3 (293회) (재)
+방송 : 재방송
+회차 : 293회
+장르 : 음악
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">음악</category>
+    <category lang="en">Music / Ballet / Dance</category>
+    <episode-num system="xmltv_ns">0.292.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202120000 +0900" stop="20261202125000 +0900" channel="OBSW.kr">
+    <title lang="ko">오지:객 (43회) (재)</title>
+    <desc lang="ko">오지:객 (43회) (재)
+방송 : 재방송
+회차 : 43회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.42.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202125000 +0900" stop="20261202130000 +0900" channel="OBSW.kr">
+    <title lang="ko">행복한 건강식탁 (8회) (재)</title>
+    <desc lang="ko">행복한 건강식탁 (8회) (재)
+방송 : 재방송
+회차 : 8회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.7.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202130000 +0900" stop="20261202140000 +0900" channel="OBSW.kr">
+    <title lang="ko">즐겁게 삽시다 (323회) (재)</title>
+    <desc lang="ko">즐겁게 삽시다 (323회) (재)
+방송 : 재방송
+회차 : 323회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.322.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202140000 +0900" stop="20261202150000 +0900" channel="OBSW.kr">
+    <title lang="ko">건강 버라이어티 &lt;올리브&gt; (107회)</title>
+    <desc lang="ko">건강 버라이어티 &lt;올리브&gt; (107회)
+회차 : 107회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.106.0/0</episode-num>
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202150000 +0900" stop="20261202160000 +0900" channel="OBSW.kr">
+    <title lang="ko">시니어의 봄 (8회) (재)</title>
+    <desc lang="ko">시니어의 봄 (8회) (재)
+방송 : 재방송
+회차 : 8회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.7.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202160000 +0900" stop="20261202170000 +0900" channel="OBSW.kr">
+    <title lang="ko">연예매거진 (926회)</title>
+    <desc lang="ko">연예매거진 (926회)
+회차 : 926회
+장르 : 예능
+등급 : 15세 이상 관람가
+한 주간의 따끈따끈한 연예계 소식을 5% 비틀어서 시청자들에게 색다른 재미를 드립니다.</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="xmltv_ns">0.925.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202170000 +0900" stop="20261202180000 +0900" channel="OBSW.kr">
+    <title lang="ko">해피 라이프 (48회) (재)</title>
+    <desc lang="ko">해피 라이프 (48회) (재)
+방송 : 재방송
+회차 : 48회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.47.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202180000 +0900" stop="20261202190000 +0900" channel="OBSW.kr">
+    <title lang="ko">별별 동물도감 (16회)</title>
+    <desc lang="ko">별별 동물도감 (16회)
+회차 : 16회
+장르 : 교육
+등급 : 전체 관람가</desc>
+    <category lang="ko">교육</category>
+    <category lang="en">Education / Science / Factual topics</category>
+    <episode-num system="xmltv_ns">0.15.0/0</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202190000 +0900" stop="20261202195000 +0900" channel="OBSW.kr">
+    <title lang="ko">오지:객 (52회) (재)</title>
+    <desc lang="ko">오지:객 (52회) (재)
+방송 : 재방송
+회차 : 52회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.51.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202195000 +0900" stop="20261202204000 +0900" channel="OBSW.kr">
+    <title lang="ko">오지:객 (53회) (재)</title>
+    <desc lang="ko">오지:객 (53회) (재)
+방송 : 재방송
+회차 : 53회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="xmltv_ns">0.52.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202204000 +0900" stop="20261202220000 +0900" channel="OBSW.kr">
+    <title lang="ko">인생법정 이것은 실화다 (61회)</title>
+    <desc lang="ko">인생법정 이것은 실화다 (61회)
+회차 : 61회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.60.0/0</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202220000 +0900" stop="20261202230000 +0900" channel="OBSW.kr">
+    <title lang="ko">멜로다큐 가족 (53회) (재)</title>
+    <desc lang="ko">멜로다큐 가족 (53회) (재)
+방송 : 재방송
+회차 : 53회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.52.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202230000 +0900" stop="20261203000000 +0900" channel="OBSW.kr">
+    <title lang="ko">휴먼다큐 마냥 이쁜 우리맘 (44회) (재)</title>
+    <desc lang="ko">휴먼다큐 마냥 이쁜 우리맘 (44회) (재)
+방송 : 재방송
+회차 : 44회
+장르 : 시사/다큐
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.43.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
     </rating>
   </programme>
 </tv>
