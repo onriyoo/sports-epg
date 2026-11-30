@@ -408,6 +408,11 @@
         "ServiceId": "423",
         "Id": "OBSW.kr",
         "Name": "OBSW"
+      },
+      {
+        "ServiceId": "253",
+        "Id": "K바둑.kr",
+        "Name": "K 바둑"
       }
     ]
   },

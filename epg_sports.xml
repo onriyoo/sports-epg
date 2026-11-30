@@ -461,6 +461,13 @@
     <display-name>246 OBSW</display-name>
     <display-name>246 SK</display-name>
   </channel>
+  <channel id="K바둑.kr">
+    <display-name>K 바둑</display-name>
+    <display-name>SK</display-name>
+    <display-name>221</display-name>
+    <display-name>221 K 바둑</display-name>
+    <display-name>221 SK</display-name>
+  </channel>
   <programme start="20261130012000 +0900" stop="20261130022000 +0900" channel="JTBC SPORTS">
     <title lang="ko">하나은행 K리그1 2026 매치 리뷰 (96회) (재)</title>
     <sub-title lang="ko">인천 VS 강원</sub-title>
@@ -56201,6 +56208,414 @@ LA 시경의 이름난 두 형사 탱고와 캐쉬. 하지만 두사람의 스�
     <previously-shown />
     <rating system="KR">
       <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+<programme start="20261130010000 +0900" stop="20261130050000 +0900" channel="K바둑.kr">
+    <title lang="ko">[신진서vs박정환] 제49기 SG배 한국일보 명인전 (재)</title>
+    <sub-title lang="ko">결승 3번기 최종국</sub-title>
+    <desc lang="ko">[신진서vs박정환] 제49기 SG배 한국일보 명인전 (재)
+부제 : 결승 3번기 최종국
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130050000 +0900" stop="20261130080000 +0900" channel="K바둑.kr">
+    <title lang="ko">[신민준vs박진솔] 제49기 SG배 한국일보 명인전 (재)</title>
+    <sub-title lang="ko">16강 8경기</sub-title>
+    <desc lang="ko">[신민준vs박진솔] 제49기 SG배 한국일보 명인전 (재)
+부제 : 16강 8경기
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130080000 +0900" stop="20261130100000 +0900" channel="K바둑.kr">
+    <title lang="ko">[김은지vs스미레] 굿초이스 K바둑 초점국 시즌4 (134회) (재)</title>
+    <sub-title lang="ko">2026 Sh수협은행배 결승 1국</sub-title>
+    <desc lang="ko">[김은지vs스미레] 굿초이스 K바둑 초점국 시즌4 (134회) (재)
+부제 : 2026 Sh수협은행배 결승 1국
+방송 : 재방송
+회차 : 134회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.133.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130100000 +0900" stop="20261130113000 +0900" channel="K바둑.kr">
+    <title lang="ko">아마바둑열전 (305회) (재)</title>
+    <sub-title lang="ko">제21회 국무총리배 세계바둑선수권대회 3</sub-title>
+    <desc lang="ko">아마바둑열전 (305회) (재)
+부제 : 제21회 국무총리배 세계바둑선수권대회 3
+방송 : 재방송
+회차 : 305회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.304.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130113000 +0900" stop="20261130130000 +0900" channel="K바둑.kr">
+    <title lang="ko">아마바둑열전 (306회) (재)</title>
+    <sub-title lang="ko">제8회 대통령배 전국바둑대회</sub-title>
+    <desc lang="ko">아마바둑열전 (306회) (재)
+부제 : 제8회 대통령배 전국바둑대회
+방송 : 재방송
+회차 : 306회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.305.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130130000 +0900" stop="20261130140000 +0900" channel="K바둑.kr">
+    <title lang="ko">[변상일vs이치리키 료] 제28회 농심신라면배 다이제스트</title>
+    <sub-title lang="ko">7국</sub-title>
+    <desc lang="ko">[변상일vs이치리키 료] 제28회 농심신라면배 다이제스트
+부제 : 7국
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130140000 +0900" stop="20261130180000 +0900" channel="K바둑.kr">
+    <title lang="ko">(생) [변상일vs랴오위안허 ]제28회 농심신라면배 세계바둑최강전</title>
+    <sub-title lang="ko">8국</sub-title>
+    <desc lang="ko">(생) [변상일vs랴오위안허 ]제28회 농심신라면배 세계바둑최강전
+부제 : 8국
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130180000 +0900" stop="20261130220000 +0900" channel="K바둑.kr">
+    <title lang="ko">[변상일vs랴오위안허] 제28회 농심신라면배 세계바둑최강전 (재)</title>
+    <sub-title lang="ko">8국</sub-title>
+    <desc lang="ko">[변상일vs랴오위안허] 제28회 농심신라면배 세계바둑최강전 (재)
+부제 : 8국
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261130220000 +0900" stop="20261201000000 +0900" channel="K바둑.kr">
+    <title lang="ko">[김은지vs스미레] 굿초이스 K바둑 초점국 시즌4 (135회) (재)</title>
+    <sub-title lang="ko">2026 Sh수협은행배 결승 2국</sub-title>
+    <desc lang="ko">[김은지vs스미레] 굿초이스 K바둑 초점국 시즌4 (135회) (재)
+부제 : 2026 Sh수협은행배 결승 2국
+방송 : 재방송
+회차 : 135회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.134.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201000000 +0900" stop="20261201020000 +0900" channel="K바둑.kr">
+    <title lang="ko">[울산 언지TV 송예슬vs 충청북도 서수경] 2026 KBF 바둑리그 전국시도 (재)</title>
+    <sub-title lang="ko">7R</sub-title>
+    <desc lang="ko">[울산 언지TV 송예슬vs 충청북도 서수경] 2026 KBF 바둑리그 전국시도 (재)
+부제 : 7R
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201020000 +0900" stop="20261201050000 +0900" channel="K바둑.kr">
+    <title lang="ko">[최정vs류샤오광] 제23회 농심신라면배 세계바둑최강전&lt;이벤트 한.중 classic 슈퍼매치 1...</title>
+    <desc lang="ko">[최정vs류샤오광] 제23회 농심신라면배 세계바둑최강전&lt;이벤트 한.중 classic 슈퍼매치 1...
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201050000 +0900" stop="20261201080000 +0900" channel="K바둑.kr">
+    <title lang="ko">[최정vs심재익] 제49기 SG배 한국일보 명인전 (재)</title>
+    <sub-title lang="ko">패자조 1회전</sub-title>
+    <desc lang="ko">[최정vs심재익] 제49기 SG배 한국일보 명인전 (재)
+부제 : 패자조 1회전
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201080000 +0900" stop="20261201090000 +0900" channel="K바둑.kr">
+    <title lang="ko">제28회 농심신라면배 다이제스트 (재)</title>
+    <desc lang="ko">제28회 농심신라면배 다이제스트 (재)
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201090000 +0900" stop="20261201130000 +0900" channel="K바둑.kr">
+    <title lang="ko">[최정vs저우훙위] 센코컵 월드바둑여류최강전 2023 (재)</title>
+    <sub-title lang="ko">결승</sub-title>
+    <desc lang="ko">[최정vs저우훙위] 센코컵 월드바둑여류최강전 2023 (재)
+부제 : 결승
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201130000 +0900" stop="20261201140000 +0900" channel="K바둑.kr">
+    <title lang="ko">제28회 농심신라면배 다이제스트</title>
+    <sub-title lang="ko">8국</sub-title>
+    <desc lang="ko">제28회 농심신라면배 다이제스트
+부제 : 8국
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201140000 +0900" stop="20261201180000 +0900" channel="K바둑.kr">
+    <title lang="ko">(생) 제28회 농심신라면배 세계바둑최강전</title>
+    <sub-title lang="ko">9국</sub-title>
+    <desc lang="ko">(생) 제28회 농심신라면배 세계바둑최강전
+부제 : 9국
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201180000 +0900" stop="20261201220000 +0900" channel="K바둑.kr">
+    <title lang="ko">제28회 농심신라면배 세계바둑최강전 (재)</title>
+    <sub-title lang="ko">9국</sub-title>
+    <desc lang="ko">제28회 농심신라면배 세계바둑최강전 (재)
+부제 : 9국
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261201220000 +0900" stop="20261202000000 +0900" channel="K바둑.kr">
+    <title lang="ko">[김은지vs스미레] 굿초이스 K바둑 초점국 시즌4 (136회) (재)</title>
+    <sub-title lang="ko">2026 Sh수협은행배 결승 3국</sub-title>
+    <desc lang="ko">[김은지vs스미레] 굿초이스 K바둑 초점국 시즌4 (136회) (재)
+부제 : 2026 Sh수협은행배 결승 3국
+방송 : 재방송
+회차 : 136회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.135.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202000000 +0900" stop="20261202020000 +0900" channel="K바둑.kr">
+    <title lang="ko">[전남광주 신현석vs 충청북도 임경호, 전남광주 김현아vs 충청북도 정지우] 2026 KBF 바...</title>
+    <desc lang="ko">[전남광주 신현석vs 충청북도 임경호, 전남광주 김현아vs 충청북도 정지우] 2026 KBF 바...
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202020000 +0900" stop="20261202050000 +0900" channel="K바둑.kr">
+    <title lang="ko">[최정vs위즈잉] 제23회 농심신라면배 세계바둑최강전&lt;이벤트 한.중 classic 슈퍼매치 2R&gt;...</title>
+    <desc lang="ko">[최정vs위즈잉] 제23회 농심신라면배 세계바둑최강전&lt;이벤트 한.중 classic 슈퍼매치 2R&gt;...
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202050000 +0900" stop="20261202080000 +0900" channel="K바둑.kr">
+    <title lang="ko">[신민준vs한승주] 제49기 SG배 한국일보 명인전 (재)</title>
+    <sub-title lang="ko">8강 1경기</sub-title>
+    <desc lang="ko">[신민준vs한승주] 제49기 SG배 한국일보 명인전 (재)
+부제 : 8강 1경기
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202080000 +0900" stop="20261202090000 +0900" channel="K바둑.kr">
+    <title lang="ko">제28회 농심신라면배 다이제스트 (재)</title>
+    <desc lang="ko">제28회 농심신라면배 다이제스트 (재)
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202090000 +0900" stop="20261202130000 +0900" channel="K바둑.kr">
+    <title lang="ko">[신진서vs구쯔하오] 제24회 농심신라면배 (재)</title>
+    <sub-title lang="ko">최종국</sub-title>
+    <desc lang="ko">[신진서vs구쯔하오] 제24회 농심신라면배 (재)
+부제 : 최종국
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202130000 +0900" stop="20261202160000 +0900" channel="K바둑.kr">
+    <title lang="ko">[김은지vs최정] 제8회 오청원배 세계여자바둑오픈 (재)</title>
+    <sub-title lang="ko">결승 3번기 1국</sub-title>
+    <desc lang="ko">[김은지vs최정] 제8회 오청원배 세계여자바둑오픈 (재)
+부제 : 결승 3번기 1국
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202160000 +0900" stop="20261202190000 +0900" channel="K바둑.kr">
+    <title lang="ko">[김은지vs최정] 제8회 오청원배 세계여자바둑오픈 (재)</title>
+    <sub-title lang="ko">결승 3번기 1국</sub-title>
+    <desc lang="ko">[김은지vs최정] 제8회 오청원배 세계여자바둑오픈 (재)
+부제 : 결승 3번기 1국
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202190000 +0900" stop="20261202210000 +0900" channel="K바둑.kr">
+    <title lang="ko">[최정vs허서현] 굿초이스 K바둑 초점국 시즌4 (137회) (재)</title>
+    <sub-title lang="ko">제31기 하림배 여자국수전 준결승</sub-title>
+    <desc lang="ko">[최정vs허서현] 굿초이스 K바둑 초점국 시즌4 (137회) (재)
+부제 : 제31기 하림배 여자국수전 준결승
+방송 : 재방송
+회차 : 137회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.136.0/0</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202210000 +0900" stop="20261202233000 +0900" channel="K바둑.kr">
+    <title lang="ko">[김은지vs최정] 제8회 오청원배 세계여자바둑오픈 (재)</title>
+    <sub-title lang="ko">결승 3번기 최종국</sub-title>
+    <desc lang="ko">[김은지vs최정] 제8회 오청원배 세계여자바둑오픈 (재)
+부제 : 결승 3번기 최종국
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261202233000 +0900" stop="20261203020000 +0900" channel="K바둑.kr">
+    <title lang="ko">[김은지vs최정] 제8회 오청원배 세계여자바둑오픈 (재)</title>
+    <sub-title lang="ko">결승 3번기 최종국</sub-title>
+    <desc lang="ko">[김은지vs최정] 제8회 오청원배 세계여자바둑오픈 (재)
+부제 : 결승 3번기 최종국
+방송 : 재방송
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
     </rating>
   </programme>
 </tv>
