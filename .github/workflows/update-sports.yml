@@ -110,13 +110,11 @@ jobs:
           import copy
 
           old_root = ET.parse("epg_sports.xml").getroot()
-          edge_channels = [c for c in old_root.findall("channel") if c.get("id") == "EDGE ON"]
-          if len(edge_channels) != 1:
-              raise SystemExit("EDGE ON 기존 채널 확인 실패")
-          old_root.remove(edge_channels[0])
-          for p in list(old_root.findall("programme")):
-              if p.get("channel") == "EDGE ON":
-                  old_root.remove(p)
+          for item in list(old_root):
+              if item.tag == "channel" and item.get("id") == "EDGE ON":
+                  old_root.remove(item)
+              elif item.tag == "programme" and item.get("channel") == "EDGE ON":
+                  old_root.remove(item)
           new_root = ET.parse("sports_update_tmp.xml").getroot()
 
           old_channels = old_root.findall("channel")
