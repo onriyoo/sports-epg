@@ -30,6 +30,25 @@ jobs:
           python -m pip install --upgrade pip
           pip install "epg2xml[curl] @ git+https://github.com/epg2xml/epg2xml.git@v2.8.2"
 
+      - name: Fix SK API endpoint
+        run: |
+          python - <<'PY_SK_FIX'
+          from pathlib import Path
+          import epg2xml.providers.sk as sk
+
+          p = Path(sk.__file__)
+          s = p.read_text(encoding="utf-8")
+
+          old = "https://www.bworld.co.kr/myb/core-prod/product/btv-channel/week-frmt-list"
+          new = "https://www.bworld.co.kr/services/live-schedule/btvcable-channel/week-frmt-list"
+
+          if old not in s:
+              raise SystemExit("기존 SK 주소를 찾지 못했습니다.")
+
+          p.write_text(s.replace(old, new), encoding="utf-8")
+          print("SK API 주소 변경 성공")
+          PY_SK_FIX
+
       - name: Refresh SK cache timestamp
         run: |
           python - <<'PYCODE'
