@@ -110,29 +110,38 @@ jobs:
           import copy
 
           old_root = ET.parse("epg_sports.xml").getroot()
+          edge_channels = [c for c in old_root.findall("channel") if c.get("id") == "EDGE ON"]
+          if len(edge_channels) != 1:
+              raise SystemExit("EDGE ON 기존 채널 확인 실패")
+          old_root.remove(edge_channels[0])
+          for p in list(old_root.findall("programme")):
+              if p.get("channel") == "EDGE ON":
+                  old_root.remove(p)
           new_root = ET.parse("sports_update_tmp.xml").getroot()
 
           old_channels = old_root.findall("channel")
           new_channels = new_root.findall("channel")
           new_programs = new_root.findall("programme")
 
-          if len(old_channels) != 67:
-              raise SystemExit("기존 채널 수 오류: 67개가 아닙니다.")
+          if len(old_channels) != 66:
+              raise SystemExit("기존 채널 수 오류: 66개가 아닙니다.")
 
           if not new_channels or not new_programs:
               raise SystemExit("신규 EPG 수집 검증 실패")
 
           old_ids = {c.get("id") for c in old_channels}
           new_ids = {c.get("id") for c in new_channels}
+          if "EDGE ON" in new_ids:
+              raise SystemExit("EDGE ON 수집 발견: 게시 중단")
 
-          if len(old_ids) != 67 or len(old_ids) != len(old_channels) or len(new_ids) != len(new_channels):
+          if len(old_ids) != 66 or len(old_ids) != len(old_channels) or len(new_ids) != len(new_channels):
               raise SystemExit("중복 채널 ID 발견")
 
           overlap_ids = new_ids & old_ids
           added_ids = new_ids - old_ids
 
           if len(overlap_ids) != len(new_ids) or len(added_ids) != 0:
-              raise SystemExit("기존 67개 채널 일치 여부 오류")
+              raise SystemExit("기존 66개 채널 일치 여부 오류")
 
           new_counts = {}
           for p in new_programs:
@@ -144,9 +153,49 @@ jobs:
               raise SystemExit('수집된 프로그램이 없습니다.')
           if not program_ids.issubset(new_ids):
               raise SystemExit('채널 정보가 없는 프로그램 발견')
-          update_ids = program_ids
-          print('이번 갱신:', len(update_ids), '채널,', len(new_programs), '편성표')
+          from collections import defaultdict
+          day_counts = defaultdict(lambda: defaultdict(int))
+          for p in new_programs:
+              start = p.get("start", "")
+              if len(start) >= 8 and start[:8].isdigit():
+                  day_counts[p.get("channel")][start[:8]] += 1
+          all_days = sorted({d for days in day_counts.values() for d in days})
+          if len(all_days) < 3:
+              raise SystemExit("신규 편성표 날짜가 3일 미만입니다.")
+          expected_days = all_days[-3:]
 
+          old_day_counts = defaultdict(lambda: defaultdict(int))
+          for p in old_root.findall("programme"):
+              start = p.get("start", "")
+              if len(start) >= 8 and start[:8].isdigit():
+                  old_day_counts[p.get("channel")][start[:8]] += 1
+
+          update_ids = {
+              cid for cid in program_ids
+              if all(day_counts[cid].get(d, 0) >= 3 for d in expected_days)
+          }
+
+          replace_dates = defaultdict(set)
+
+          for cid in update_ids:
+              for day in expected_days:
+                  new_count = day_counts[cid].get(day, 0)
+                  old_count = old_day_counts[cid].get(day, 0)
+
+                  if new_count < 3:
+                      continue
+
+                  if old_count >= 3 and new_count < old_count * 0.6:
+                      continue
+
+                  replace_dates[cid].add(day)
+
+          updated_ids = {cid for cid, dates in replace_dates.items() if dates}
+          skipped_ids = program_ids - updated_ids
+
+          print("갱신 채널:", len(updated_ids))
+          print("기존 자료 유지 채널:", sorted(skipped_ids))
+          print("교체 날짜별 편성:", sum(len(d) for d in replace_dates.values()))
           merged_root = ET.Element(old_root.tag, old_root.attrib)
 
           inserted = False
@@ -158,7 +207,8 @@ jobs:
                           merged_root.append(copy.deepcopy(c))
                   inserted = True
 
-              if child.tag == "programme" and child.get("channel") in update_ids:
+              if (child.tag == "programme" and
+                  child.get("start", "")[:8] in replace_dates.get(child.get("channel"), set())):
                   continue
               merged_root.append(copy.deepcopy(child))
 
@@ -168,7 +218,9 @@ jobs:
                       merged_root.append(copy.deepcopy(c))
 
           for p in new_programs:
-              merged_root.append(copy.deepcopy(p))
+              start = p.get("start", "")
+              if start[:8] in replace_dates.get(p.get("channel"), set()):
+                  merged_root.append(copy.deepcopy(p))
 
           # XMLTV: 채널 정보를 편성 정보보다 먼저 배치
           _children = list(merged_root)
@@ -179,8 +231,8 @@ jobs:
           merged_channels = merged_root.findall("channel")
           merged_programs = merged_root.findall("programme")
 
-          if len(merged_channels) != 67:
-              raise SystemExit("병합 후 채널 수 오류: 67개")
+          if len(merged_channels) != 66:
+              raise SystemExit("병합 후 채널 수 오류: 66개")
 
           counts = {}
           for p in merged_programs:
@@ -195,6 +247,22 @@ jobs:
           if missing:
               raise SystemExit(f"편성정보 없는 채널: {missing}")
 
+          known_ids = {c.get("id") for c in merged_channels}
+
+          orphan_ids = {
+              p.get("channel") for p in merged_programs
+              if p.get("channel") not in known_ids
+          }
+          if orphan_ids:
+              raise SystemExit(f"채널 연결 오류: {orphan_ids}")
+
+          keys = [
+              (p.get("channel"), p.get("start"), p.get("stop"),
+               p.findtext("title", default=""))
+              for p in merged_programs
+          ]
+          if len(keys) != len(set(keys)):
+              raise SystemExit("중복 편성표 발견: 게시 중단")
           ET.ElementTree(merged_root).write(
               "sports_update_merged.xml",
               encoding="utf-8",
