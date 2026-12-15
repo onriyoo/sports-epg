@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE tv SYSTEM "xmltv.dtd">
+<?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="epg2xml v2.8.2"><channel id="JTBC SPORTS">
     <display-name>JTBC SPORTS</display-name>
     <display-name>SK</display-name>
@@ -660,6 +659,34 @@
     <display-name>995</display-name>
     <display-name>995 E채널</display-name>
     <display-name>995 SK</display-name>
+  </channel>
+  <channel id="라이프타임.kr">
+    <display-name>라이프타임</display-name>
+    <display-name>SK</display-name>
+    <display-name>97</display-name>
+    <display-name>97 라이프타임</display-name>
+    <display-name>97 SK</display-name>
+  </channel>
+  <channel id="중화TV.kr">
+    <display-name>중화TV</display-name>
+    <display-name>SK</display-name>
+    <display-name>133</display-name>
+    <display-name>133 중화TV</display-name>
+    <display-name>133 SK</display-name>
+  </channel>
+  <channel id="SBS골프.kr">
+    <display-name>SBS GOLF</display-name>
+    <display-name>SK</display-name>
+    <display-name>977</display-name>
+    <display-name>977 SBS GOLF</display-name>
+    <display-name>977 SK</display-name>
+  </channel>
+  <channel id="SBS골프2.kr">
+    <display-name>SBS Golf2</display-name>
+    <display-name>SK</display-name>
+    <display-name>972</display-name>
+    <display-name>972 SBS Golf2</display-name>
+    <display-name>972 SK</display-name>
   </channel>
   <programme start="20261204010000 +0900" stop="20261204023000 +0900" channel="JTBC SPORTS">
     <title lang="ko">26-27 IBSF 봅슬레이 스켈레톤 월드컵 (재)</title>
@@ -265761,6 +265788,3144 @@ TOP6 가 특정 시간 동안 전국 각지에서 걸려온 전화를 통해 신
     <previously-shown />
     <rating system="KR">
       <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+<programme start="20261215010000 +0900" stop="20261215013100 +0900" channel="라이프타임.kr">
+    <title lang="ko">문화유산 미스토리 (13회)</title>
+    <desc lang="ko">문화유산 미스토리 (13회)
+회차 : 13회
+장르 : 시사/다큐
+등급 : 전체 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">13</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215013100 +0900" stop="20261215020600 +0900" channel="라이프타임.kr">
+    <title lang="ko">문화유산 미스토리 (23회)</title>
+    <desc lang="ko">문화유산 미스토리 (23회)
+회차 : 23회
+장르 : 시사/다큐
+등급 : 전체 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">23</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215020600 +0900" stop="20261215030900 +0900" channel="라이프타임.kr">
+    <title lang="ko">미스터리 팩트체크 (99회)</title>
+    <desc lang="ko">미스터리 팩트체크 (99회)
+회차 : 99회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">99</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215030900 +0900" stop="20261215040600 +0900" channel="라이프타임.kr">
+    <title lang="ko">히스토리 다큐 인사이드 (6회)</title>
+    <sub-title lang="ko">충격 현장: 미스터리 X</sub-title>
+    <desc lang="ko">히스토리 다큐 인사이드 (6회)
+부제 : 충격 현장: 미스터리 X
+회차 : 6회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">6</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215040600 +0900" stop="20261215050200 +0900" channel="라이프타임.kr">
+    <title lang="ko">히스토리 다큐 인사이드 (4회)</title>
+    <sub-title lang="ko">X파일: 전설의 괴수들 (한국어 더빙)</sub-title>
+    <desc lang="ko">히스토리 다큐 인사이드 (4회)
+부제 : X파일: 전설의 괴수들 (한국어 더빙)
+회차 : 4회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">4</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215050200 +0900" stop="20261215063700 +0900" channel="라이프타임.kr">
+    <title lang="ko">X파일: 외계인의 흔적-문명의 기원 (11회)</title>
+    <desc lang="ko">X파일: 외계인의 흔적-문명의 기원 (11회)
+회차 : 11회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">11</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215063700 +0900" stop="20261215075700 +0900" channel="라이프타임.kr">
+    <title lang="ko">체크인 한양 (15회)</title>
+    <desc lang="ko">체크인 한양 (15회)
+방송 : 재방송
+회차 : 15회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">15</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215075700 +0900" stop="20261215092600 +0900" channel="라이프타임.kr">
+    <title lang="ko">탐정들의 영업비밀 (97회)</title>
+    <desc lang="ko">탐정들의 영업비밀 (97회)
+방송 : 재방송
+회차 : 97회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">97</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215092600 +0900" stop="20261215104900 +0900" channel="라이프타임.kr">
+    <title lang="ko">TV 동물농장 (16회)</title>
+    <desc lang="ko">TV 동물농장 (16회)
+방송 : 재방송
+회차 : 16회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">16</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215104900 +0900" stop="20261215120400 +0900" channel="라이프타임.kr">
+    <title lang="ko">용감한 형사들 4 (71회)</title>
+    <desc lang="ko">용감한 형사들 4 (71회)
+방송 : 재방송
+회차 : 71회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">71</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215120400 +0900" stop="20261215133100 +0900" channel="라이프타임.kr">
+    <title lang="ko">그것이 알고싶다 (2회)</title>
+    <desc lang="ko">그것이 알고싶다 (2회)
+방송 : 재방송
+회차 : 2회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215133100 +0900" stop="20261215150200 +0900" channel="라이프타임.kr">
+    <title lang="ko">탐정들의 영업비밀 (97회)</title>
+    <desc lang="ko">탐정들의 영업비밀 (97회)
+방송 : 재방송
+회차 : 97회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">97</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215150200 +0900" stop="20261215170100 +0900" channel="라이프타임.kr">
+    <title lang="ko">벌거벗은 세계사 (218회)</title>
+    <desc lang="ko">벌거벗은 세계사 (218회)
+방송 : 재방송
+회차 : 218회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">218</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215170100 +0900" stop="20261215182300 +0900" channel="라이프타임.kr">
+    <title lang="ko">TV 동물농장 (16회)</title>
+    <desc lang="ko">TV 동물농장 (16회)
+방송 : 재방송
+회차 : 16회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">16</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215182300 +0900" stop="20261215194900 +0900" channel="라이프타임.kr">
+    <title lang="ko">그것이 알고싶다 (2회)</title>
+    <desc lang="ko">그것이 알고싶다 (2회)
+방송 : 재방송
+회차 : 2회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215194900 +0900" stop="20261215205300 +0900" channel="라이프타임.kr">
+    <title lang="ko">과학수사대-스모킹건 시즌2 (72회)</title>
+    <desc lang="ko">과학수사대-스모킹건 시즌2 (72회)
+방송 : 재방송
+회차 : 72회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">72</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215205300 +0900" stop="20261215230000 +0900" channel="라이프타임.kr">
+    <title lang="ko">한블리 한문철의 블랙박스 리뷰 (10회)</title>
+    <desc lang="ko">한블리 한문철의 블랙박스 리뷰 (10회)
+회차 : 10회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">10</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215230000 +0900" stop="20261216001200 +0900" channel="라이프타임.kr">
+    <title lang="ko">용감한 형사들 4 (72회)</title>
+    <desc lang="ko">용감한 형사들 4 (72회)
+방송 : 재방송
+회차 : 72회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">72</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216001200 +0900" stop="20261216013000 +0900" channel="라이프타임.kr">
+    <title lang="ko">마녀 (3회)</title>
+    <desc lang="ko">마녀 (3회)
+방송 : 재방송
+회차 : 3회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">3</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216013000 +0900" stop="20261216020000 +0900" channel="라이프타임.kr">
+    <title lang="ko">K-ASMR (53회)</title>
+    <desc lang="ko">K-ASMR (53회)
+회차 : 53회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">53</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216020000 +0900" stop="20261216030000 +0900" channel="라이프타임.kr">
+    <title lang="ko">미스터리 팩트체크 (100회)</title>
+    <desc lang="ko">미스터리 팩트체크 (100회)
+회차 : 100회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">100</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216030000 +0900" stop="20261216040000 +0900" channel="라이프타임.kr">
+    <title lang="ko">[히스토리 다큐 인사이드] 그때 그 시절: 아찔한 순간들 2 (6회)</title>
+    <desc lang="ko">[히스토리 다큐 인사이드] 그때 그 시절: 아찔한 순간들 2 (6회)
+회차 : 6회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">6</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216040000 +0900" stop="20261216050000 +0900" channel="라이프타임.kr">
+    <title lang="ko">[히스토리 다큐 인사이드] X파일: 외계인의 흔적18 (한국어 더빙) (4회)</title>
+    <desc lang="ko">[히스토리 다큐 인사이드] X파일: 외계인의 흔적18 (한국어 더빙) (4회)
+회차 : 4회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">4</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216050000 +0900" stop="20261216060000 +0900" channel="라이프타임.kr">
+    <title lang="ko">[히스토리 다큐 인사이드] X파일: 외계인의 흔적18 (한국어 더빙) (5회)</title>
+    <desc lang="ko">[히스토리 다큐 인사이드] X파일: 외계인의 흔적18 (한국어 더빙) (5회)
+회차 : 5회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">5</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216060000 +0900" stop="20261216070000 +0900" channel="라이프타임.kr">
+    <title lang="ko">STEP 5 STEP (12회)</title>
+    <desc lang="ko">STEP 5 STEP (12회)
+회차 : 12회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">12</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216070000 +0900" stop="20261216084000 +0900" channel="라이프타임.kr">
+    <title lang="ko">X파일: 외계인의 흔적-문명의 기원 (12회)</title>
+    <desc lang="ko">X파일: 외계인의 흔적-문명의 기원 (12회)
+회차 : 12회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">12</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216084000 +0900" stop="20261216094000 +0900" channel="라이프타임.kr">
+    <title lang="ko">과학수사대 스모킹 건 시즌2 (72회)</title>
+    <desc lang="ko">과학수사대 스모킹 건 시즌2 (72회)
+방송 : 재방송
+회차 : 72회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">72</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216094000 +0900" stop="20261216105000 +0900" channel="라이프타임.kr">
+    <title lang="ko">용감한 형사들 4 (72회)</title>
+    <desc lang="ko">용감한 형사들 4 (72회)
+방송 : 재방송
+회차 : 72회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">72</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216105000 +0900" stop="20261216131000 +0900" channel="라이프타임.kr">
+    <title lang="ko">한블리 한문철의 블랙박스 리뷰 (10회)</title>
+    <desc lang="ko">한블리 한문철의 블랙박스 리뷰 (10회)
+방송 : 재방송
+회차 : 10회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">10</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216131000 +0900" stop="20261216150000 +0900" channel="라이프타임.kr">
+    <title lang="ko">벌거벗은 세계사 (218회)</title>
+    <desc lang="ko">벌거벗은 세계사 (218회)
+방송 : 재방송
+회차 : 218회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">218</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216150000 +0900" stop="20261216161000 +0900" channel="라이프타임.kr">
+    <title lang="ko">용감한 형사들 4 (72회)</title>
+    <desc lang="ko">용감한 형사들 4 (72회)
+방송 : 재방송
+회차 : 72회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">72</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216161000 +0900" stop="20261216171000 +0900" channel="라이프타임.kr">
+    <title lang="ko">과학수사대 스모킹 건 시즌2 (72회)</title>
+    <desc lang="ko">과학수사대 스모킹 건 시즌2 (72회)
+방송 : 재방송
+회차 : 72회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">72</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216171000 +0900" stop="20261216193000 +0900" channel="라이프타임.kr">
+    <title lang="ko">한블리 한문철의 블랙박스 리뷰 (10회)</title>
+    <desc lang="ko">한블리 한문철의 블랙박스 리뷰 (10회)
+방송 : 재방송
+회차 : 10회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">10</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216193000 +0900" stop="20261216210000 +0900" channel="라이프타임.kr">
+    <title lang="ko">탐정들의 영업비밀 (117회)</title>
+    <desc lang="ko">탐정들의 영업비밀 (117회)
+방송 : 재방송
+회차 : 117회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">117</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216210000 +0900" stop="20261216225000 +0900" channel="라이프타임.kr">
+    <title lang="ko">벌거벗은 세계사 (236회)</title>
+    <desc lang="ko">벌거벗은 세계사 (236회)
+회차 : 236회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">236</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216225000 +0900" stop="20261217002000 +0900" channel="라이프타임.kr">
+    <title lang="ko">용감한 형사들 5 (4회)</title>
+    <desc lang="ko">용감한 형사들 5 (4회)
+방송 : 재방송
+회차 : 4회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">4</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217002000 +0900" stop="20261217020000 +0900" channel="라이프타임.kr">
+    <title lang="ko">X파일: 외계인의 흔적-문명의 기원 2 (3회)</title>
+    <desc lang="ko">X파일: 외계인의 흔적-문명의 기원 2 (3회)
+회차 : 3회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">3</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217020000 +0900" stop="20261217030000 +0900" channel="라이프타임.kr">
+    <title lang="ko">미스터리 팩트체크 (101회)</title>
+    <desc lang="ko">미스터리 팩트체크 (101회)
+회차 : 101회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">101</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217030000 +0900" stop="20261217040000 +0900" channel="라이프타임.kr">
+    <title lang="ko">[히스토리 다큐 인사이드] 전당포 사나이들 25 (29회)</title>
+    <desc lang="ko">[히스토리 다큐 인사이드] 전당포 사나이들 25 (29회)
+회차 : 29회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">29</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217040000 +0900" stop="20261217050000 +0900" channel="라이프타임.kr">
+    <title lang="ko">[히스토리 다큐 인사이드] 다크 X파일: 국가 기밀 폭로 2 (한국어 더빙) (15회)</title>
+    <desc lang="ko">[히스토리 다큐 인사이드] 다크 X파일: 국가 기밀 폭로 2 (한국어 더빙) (15회)
+회차 : 15회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">15</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217050000 +0900" stop="20261217061000 +0900" channel="라이프타임.kr">
+    <title lang="ko">K-ASMR (45회)</title>
+    <desc lang="ko">K-ASMR (45회)
+회차 : 45회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">45</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217061000 +0900" stop="20261217064000 +0900" channel="라이프타임.kr">
+    <title lang="ko">댕댕이와 함께하는 문화유산 산책 (2회)</title>
+    <desc lang="ko">댕댕이와 함께하는 문화유산 산책 (2회)
+회차 : 2회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">2</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217064000 +0900" stop="20261217071000 +0900" channel="라이프타임.kr">
+    <title lang="ko">랜드마크 (4회)</title>
+    <desc lang="ko">랜드마크 (4회)
+회차 : 4회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">4</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217071000 +0900" stop="20261217081000 +0900" channel="라이프타임.kr">
+    <title lang="ko">세상의 모든 미스터리 (91회)</title>
+    <desc lang="ko">세상의 모든 미스터리 (91회)
+회차 : 91회
+장르 : 시사/다큐
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">91</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217081000 +0900" stop="20261217100000 +0900" channel="라이프타임.kr">
+    <title lang="ko">벌거벗은 세계사 (236회)</title>
+    <desc lang="ko">벌거벗은 세계사 (236회)
+방송 : 재방송
+회차 : 236회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">236</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217100000 +0900" stop="20261217113000 +0900" channel="라이프타임.kr">
+    <title lang="ko">탐정들의 영업비밀 (117회)</title>
+    <desc lang="ko">탐정들의 영업비밀 (117회)
+방송 : 재방송
+회차 : 117회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">117</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217113000 +0900" stop="20261217130000 +0900" channel="라이프타임.kr">
+    <title lang="ko">용감한 형사들 5 (4회)</title>
+    <desc lang="ko">용감한 형사들 5 (4회)
+방송 : 재방송
+회차 : 4회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">4</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217130000 +0900" stop="20261217142000 +0900" channel="라이프타임.kr">
+    <title lang="ko">TV 동물농장 (17회)</title>
+    <desc lang="ko">TV 동물농장 (17회)
+회차 : 17회
+장르 : 교양
+등급 : 전체 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">17</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217142000 +0900" stop="20261217161000 +0900" channel="라이프타임.kr">
+    <title lang="ko">벌거벗은 세계사 (236회)</title>
+    <desc lang="ko">벌거벗은 세계사 (236회)
+방송 : 재방송
+회차 : 236회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">236</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217161000 +0900" stop="20261217174000 +0900" channel="라이프타임.kr">
+    <title lang="ko">탐정들의 영업비밀 (117회)</title>
+    <desc lang="ko">탐정들의 영업비밀 (117회)
+방송 : 재방송
+회차 : 117회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">117</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217174000 +0900" stop="20261217184000 +0900" channel="라이프타임.kr">
+    <title lang="ko">과학수사대 스모킹 건 시즌2 (73회)</title>
+    <desc lang="ko">과학수사대 스모킹 건 시즌2 (73회)
+방송 : 재방송
+회차 : 73회
+장르 : 교양
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">73</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217184000 +0900" stop="20261217201000 +0900" channel="라이프타임.kr">
+    <title lang="ko">용감한 형사들 5 (4회)</title>
+    <desc lang="ko">용감한 형사들 5 (4회)
+방송 : 재방송
+회차 : 4회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">4</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217201000 +0900" stop="20261217213000 +0900" channel="라이프타임.kr">
+    <title lang="ko">용감한 형사들 5 (20회)</title>
+    <desc lang="ko">용감한 형사들 5 (20회)
+회차 : 20회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">20</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217213000 +0900" stop="20261217230000 +0900" channel="라이프타임.kr">
+    <title lang="ko">탐정들의 영업비밀 (118회)</title>
+    <desc lang="ko">탐정들의 영업비밀 (118회)
+방송 : 재방송
+회차 : 118회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">118</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217230000 +0900" stop="20261218003000 +0900" channel="라이프타임.kr">
+    <title lang="ko">그것이 알고 싶다 (3회)</title>
+    <desc lang="ko">그것이 알고 싶다 (3회)
+방송 : 재방송
+회차 : 3회
+장르 : 시사/다큐
+등급 : 전체 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">3</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215000000 +0900" stop="20261215005000 +0900" channel="중화TV.kr">
+    <title lang="ko">위클리 차이나우 (231회)</title>
+    <desc lang="ko">위클리 차이나우 (231회)
+방송 : 재방송
+회차 : 231회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">231</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215005000 +0900" stop="20261215020000 +0900" channel="중화TV.kr">
+    <title lang="ko">70억의 선택 (113회)</title>
+    <desc lang="ko">70억의 선택 (113회)
+회차 : 113회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">113</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215020000 +0900" stop="20261215030000 +0900" channel="중화TV.kr">
+    <title lang="ko">차이나 인더스트리 (1회)</title>
+    <desc lang="ko">차이나 인더스트리 (1회)
+방송 : 재방송
+회차 : 1회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">1</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215030000 +0900" stop="20261215040000 +0900" channel="중화TV.kr">
+    <title lang="ko">차이나 인더스트리 (2회)</title>
+    <desc lang="ko">차이나 인더스트리 (2회)
+방송 : 재방송
+회차 : 2회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215040000 +0900" stop="20261215051000 +0900" channel="중화TV.kr">
+    <title lang="ko">해성 여자기성전 (1회)</title>
+    <desc lang="ko">해성 여자기성전 (1회)
+방송 : 재방송
+회차 : 1회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">1</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215051000 +0900" stop="20261215061000 +0900" channel="중화TV.kr">
+    <title lang="ko">해성 여자기성전 (2회)</title>
+    <desc lang="ko">해성 여자기성전 (2회)
+방송 : 재방송
+회차 : 2회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215061000 +0900" stop="20261215071000 +0900" channel="중화TV.kr">
+    <title lang="ko">해성 여자기성전 (3회)</title>
+    <desc lang="ko">해성 여자기성전 (3회)
+방송 : 재방송
+회차 : 3회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">3</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215071000 +0900" stop="20261215080000 +0900" channel="중화TV.kr">
+    <title lang="ko">위클리 차이나우 (259회)</title>
+    <desc lang="ko">위클리 차이나우 (259회)
+방송 : 재방송
+회차 : 259회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">259</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215080000 +0900" stop="20261215085000 +0900" channel="중화TV.kr">
+    <title lang="ko">위클리 차이나우 (260회)</title>
+    <desc lang="ko">위클리 차이나우 (260회)
+방송 : 재방송
+회차 : 260회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">260</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215085000 +0900" stop="20261215100000 +0900" channel="중화TV.kr">
+    <title lang="ko">술맛 나는 여행 '주유천하2' (4회)</title>
+    <desc lang="ko">술맛 나는 여행 '주유천하2' (4회)
+방송 : 재방송
+회차 : 4회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">4</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215100000 +0900" stop="20261215110000 +0900" channel="중화TV.kr">
+    <title lang="ko">꿈속의 당신처럼 (18회)</title>
+    <desc lang="ko">꿈속의 당신처럼 (18회)
+방송 : 재방송
+회차 : 18회
+장르 : 드라마
+등급 : 15세 이상 관람가
+도성 최고의 악녀로 유명한 '섭상유'는 완벽한 외모에 황제의 신임까지 받는 '영옥헌'을 쫓아다니다 결...</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">18</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215110000 +0900" stop="20261215120000 +0900" channel="중화TV.kr">
+    <title lang="ko">꿈속의 당신처럼 (19회)</title>
+    <desc lang="ko">꿈속의 당신처럼 (19회)
+방송 : 재방송
+회차 : 19회
+장르 : 드라마
+등급 : 15세 이상 관람가
+도성 최고의 악녀로 유명한 '섭상유'는 완벽한 외모에 황제의 신임까지 받는 '영옥헌'을 쫓아다니다 결...</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">19</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215120000 +0900" stop="20261215130000 +0900" channel="중화TV.kr">
+    <title lang="ko">우리들의 1999 (24회)</title>
+    <desc lang="ko">우리들의 1999 (24회)
+방송 : 재방송
+회차 : 24회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">24</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215130000 +0900" stop="20261215140000 +0900" channel="중화TV.kr">
+    <title lang="ko">장상사 (3회)</title>
+    <desc lang="ko">장상사 (3회)
+방송 : 재방송
+회차 : 3회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">3</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215140000 +0900" stop="20261215151000 +0900" channel="중화TV.kr">
+    <title lang="ko">장상사 (4회)</title>
+    <desc lang="ko">장상사 (4회)
+방송 : 재방송
+회차 : 4회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">4</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215151000 +0900" stop="20261215160000 +0900" channel="중화TV.kr">
+    <title lang="ko">강희암행록3 (5회)</title>
+    <desc lang="ko">강희암행록3 (5회)
+방송 : 재방송
+회차 : 5회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">5</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215160000 +0900" stop="20261215171000 +0900" channel="중화TV.kr">
+    <title lang="ko">강희암행록3 (6회)</title>
+    <desc lang="ko">강희암행록3 (6회)
+방송 : 재방송
+회차 : 6회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">6</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215171000 +0900" stop="20261215181000 +0900" channel="중화TV.kr">
+    <title lang="ko">엉망진창 춘가네 (12회)</title>
+    <desc lang="ko">엉망진창 춘가네 (12회)
+방송 : 재방송
+회차 : 12회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">12</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215181000 +0900" stop="20261215191000 +0900" channel="중화TV.kr">
+    <title lang="ko">엉망진창 춘가네 (13회)</title>
+    <desc lang="ko">엉망진창 춘가네 (13회)
+방송 : 재방송
+회차 : 13회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">13</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215191000 +0900" stop="20261215201000 +0900" channel="중화TV.kr">
+    <title lang="ko">양경십오일 (12회)</title>
+    <desc lang="ko">양경십오일 (12회)
+방송 : 재방송
+회차 : 12회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">12</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215201000 +0900" stop="20261215211000 +0900" channel="중화TV.kr">
+    <title lang="ko">양경십오일 (13회)</title>
+    <desc lang="ko">양경십오일 (13회)
+방송 : 재방송
+회차 : 13회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">13</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215211000 +0900" stop="20261215220000 +0900" channel="중화TV.kr">
+    <title lang="ko">양경십오일 (14회)</title>
+    <desc lang="ko">양경십오일 (14회)
+방송 : 재방송
+회차 : 14회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">14</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215220000 +0900" stop="20261215231000 +0900" channel="중화TV.kr">
+    <title lang="ko">가금채 (16회)</title>
+    <desc lang="ko">가금채 (16회)
+방송 : 재방송
+회차 : 16회
+장르 : 드라마
+등급 : 19세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">16</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>19세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215231000 +0900" stop="20261216001000 +0900" channel="중화TV.kr">
+    <title lang="ko">가금채 (17회)</title>
+    <desc lang="ko">가금채 (17회)
+회차 : 17회
+장르 : 드라마
+등급 : 19세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">17</episode-num>
+    <rating system="KR">
+      <value>19세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216001000 +0900" stop="20261216010000 +0900" channel="중화TV.kr">
+    <title lang="ko">위클리 차이나우 (232회)</title>
+    <desc lang="ko">위클리 차이나우 (232회)
+방송 : 재방송
+회차 : 232회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">232</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216010000 +0900" stop="20261216020000 +0900" channel="중화TV.kr">
+    <title lang="ko">70억의 선택 (114회)</title>
+    <desc lang="ko">70억의 선택 (114회)
+회차 : 114회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">114</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216020000 +0900" stop="20261216030000 +0900" channel="중화TV.kr">
+    <title lang="ko">차이나 인더스트리 (2회)</title>
+    <desc lang="ko">차이나 인더스트리 (2회)
+방송 : 재방송
+회차 : 2회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216030000 +0900" stop="20261216041000 +0900" channel="중화TV.kr">
+    <title lang="ko">차이나 인더스트리 (3회)</title>
+    <desc lang="ko">차이나 인더스트리 (3회)
+방송 : 재방송
+회차 : 3회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">3</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216041000 +0900" stop="20261216052000 +0900" channel="중화TV.kr">
+    <title lang="ko">해성 여자기성전 (4회)</title>
+    <desc lang="ko">해성 여자기성전 (4회)
+방송 : 재방송
+회차 : 4회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">4</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216052000 +0900" stop="20261216061000 +0900" channel="중화TV.kr">
+    <title lang="ko">해성 여자기성전 (5회)</title>
+    <desc lang="ko">해성 여자기성전 (5회)
+방송 : 재방송
+회차 : 5회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">5</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216061000 +0900" stop="20261216070000 +0900" channel="중화TV.kr">
+    <title lang="ko">해성 여자기성전 (6회)</title>
+    <desc lang="ko">해성 여자기성전 (6회)
+방송 : 재방송
+회차 : 6회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">6</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216070000 +0900" stop="20261216080000 +0900" channel="중화TV.kr">
+    <title lang="ko">위클리 차이나우 (261회)</title>
+    <desc lang="ko">위클리 차이나우 (261회)
+방송 : 재방송
+회차 : 261회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">261</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216080000 +0900" stop="20261216085000 +0900" channel="중화TV.kr">
+    <title lang="ko">위클리 차이나우 (262회)</title>
+    <desc lang="ko">위클리 차이나우 (262회)
+방송 : 재방송
+회차 : 262회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">262</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216085000 +0900" stop="20261216100000 +0900" channel="중화TV.kr">
+    <title lang="ko">술맛 나는 여행 '주유천하2' (5회)</title>
+    <desc lang="ko">술맛 나는 여행 '주유천하2' (5회)
+방송 : 재방송
+회차 : 5회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">5</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216100000 +0900" stop="20261216111000 +0900" channel="중화TV.kr">
+    <title lang="ko">꿈속의 당신처럼 (20회)</title>
+    <desc lang="ko">꿈속의 당신처럼 (20회)
+방송 : 재방송
+회차 : 20회
+장르 : 드라마
+등급 : 15세 이상 관람가
+도성 최고의 악녀로 유명한 '섭상유'는 완벽한 외모에 황제의 신임까지 받는 '영옥헌'을 쫓아다니다 결...</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">20</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216111000 +0900" stop="20261216121000 +0900" channel="중화TV.kr">
+    <title lang="ko">꿈속의 당신처럼 (21회)</title>
+    <desc lang="ko">꿈속의 당신처럼 (21회)
+방송 : 재방송
+회차 : 21회
+장르 : 드라마
+등급 : 15세 이상 관람가
+도성 최고의 악녀로 유명한 '섭상유'는 완벽한 외모에 황제의 신임까지 받는 '영옥헌'을 쫓아다니다 결...</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">21</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216121000 +0900" stop="20261216131000 +0900" channel="중화TV.kr">
+    <title lang="ko">우리들의 1999 (25회)</title>
+    <desc lang="ko">우리들의 1999 (25회)
+방송 : 재방송
+회차 : 25회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">25</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216131000 +0900" stop="20261216141000 +0900" channel="중화TV.kr">
+    <title lang="ko">장상사 (5회)</title>
+    <desc lang="ko">장상사 (5회)
+방송 : 재방송
+회차 : 5회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">5</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216141000 +0900" stop="20261216151000 +0900" channel="중화TV.kr">
+    <title lang="ko">장상사 (6회)</title>
+    <desc lang="ko">장상사 (6회)
+방송 : 재방송
+회차 : 6회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">6</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216151000 +0900" stop="20261216161000 +0900" channel="중화TV.kr">
+    <title lang="ko">강희암행록3 (7회)</title>
+    <desc lang="ko">강희암행록3 (7회)
+방송 : 재방송
+회차 : 7회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">7</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216161000 +0900" stop="20261216171000 +0900" channel="중화TV.kr">
+    <title lang="ko">강희암행록3 (8회)</title>
+    <desc lang="ko">강희암행록3 (8회)
+방송 : 재방송
+회차 : 8회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">8</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216171000 +0900" stop="20261216181000 +0900" channel="중화TV.kr">
+    <title lang="ko">엉망진창 춘가네 (14회)</title>
+    <desc lang="ko">엉망진창 춘가네 (14회)
+방송 : 재방송
+회차 : 14회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">14</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216181000 +0900" stop="20261216191000 +0900" channel="중화TV.kr">
+    <title lang="ko">엉망진창 춘가네 (15회)</title>
+    <desc lang="ko">엉망진창 춘가네 (15회)
+방송 : 재방송
+회차 : 15회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">15</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216191000 +0900" stop="20261216201000 +0900" channel="중화TV.kr">
+    <title lang="ko">양경십오일 (15회)</title>
+    <desc lang="ko">양경십오일 (15회)
+방송 : 재방송
+회차 : 15회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">15</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216201000 +0900" stop="20261216210000 +0900" channel="중화TV.kr">
+    <title lang="ko">양경십오일 (16회)</title>
+    <desc lang="ko">양경십오일 (16회)
+방송 : 재방송
+회차 : 16회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">16</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216210000 +0900" stop="20261216220000 +0900" channel="중화TV.kr">
+    <title lang="ko">양경십오일 (17회)</title>
+    <desc lang="ko">양경십오일 (17회)
+방송 : 재방송
+회차 : 17회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">17</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216220000 +0900" stop="20261216230000 +0900" channel="중화TV.kr">
+    <title lang="ko">가금채 (17회)</title>
+    <desc lang="ko">가금채 (17회)
+방송 : 재방송
+회차 : 17회
+장르 : 드라마
+등급 : 19세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">17</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>19세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216230000 +0900" stop="20261217000000 +0900" channel="중화TV.kr">
+    <title lang="ko">가금채 (18회)</title>
+    <desc lang="ko">가금채 (18회)
+회차 : 18회
+장르 : 드라마
+등급 : 19세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">18</episode-num>
+    <rating system="KR">
+      <value>19세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217000000 +0900" stop="20261217005000 +0900" channel="중화TV.kr">
+    <title lang="ko">위클리 차이나우 (233회)</title>
+    <desc lang="ko">위클리 차이나우 (233회)
+방송 : 재방송
+회차 : 233회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">233</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217005000 +0900" stop="20261217020000 +0900" channel="중화TV.kr">
+    <title lang="ko">70억의 선택 (115회)</title>
+    <desc lang="ko">70억의 선택 (115회)
+회차 : 115회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">115</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217020000 +0900" stop="20261217030000 +0900" channel="중화TV.kr">
+    <title lang="ko">차이나 인더스트리 (3회)</title>
+    <desc lang="ko">차이나 인더스트리 (3회)
+방송 : 재방송
+회차 : 3회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">3</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217030000 +0900" stop="20261217041000 +0900" channel="중화TV.kr">
+    <title lang="ko">차이나 인더스트리 (4회)</title>
+    <desc lang="ko">차이나 인더스트리 (4회)
+방송 : 재방송
+회차 : 4회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">4</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217041000 +0900" stop="20261217051000 +0900" channel="중화TV.kr">
+    <title lang="ko">해성 여자기성전 (7회)</title>
+    <desc lang="ko">해성 여자기성전 (7회)
+방송 : 재방송
+회차 : 7회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">7</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217051000 +0900" stop="20261217061000 +0900" channel="중화TV.kr">
+    <title lang="ko">해성 여자기성전 (8회)</title>
+    <desc lang="ko">해성 여자기성전 (8회)
+방송 : 재방송
+회차 : 8회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">8</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217061000 +0900" stop="20261217071000 +0900" channel="중화TV.kr">
+    <title lang="ko">해성 여자기성전 (9회)</title>
+    <desc lang="ko">해성 여자기성전 (9회)
+방송 : 재방송
+회차 : 9회
+장르 : 라이프
+등급 : 전체 관람가</desc>
+    <category lang="ko">라이프</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">9</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217071000 +0900" stop="20261217080000 +0900" channel="중화TV.kr">
+    <title lang="ko">위클리 차이나우 (263회)</title>
+    <desc lang="ko">위클리 차이나우 (263회)
+방송 : 재방송
+회차 : 263회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">263</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217080000 +0900" stop="20261217085000 +0900" channel="중화TV.kr">
+    <title lang="ko">위클리 차이나우 (264회)</title>
+    <desc lang="ko">위클리 차이나우 (264회)
+방송 : 재방송
+회차 : 264회
+장르 : 교양
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">교양</category>
+    <category lang="en">Arts / Culture (without music)</category>
+    <episode-num system="onscreen">264</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217085000 +0900" stop="20261217100000 +0900" channel="중화TV.kr">
+    <title lang="ko">술맛 나는 여행 '주유천하2' (6회)</title>
+    <desc lang="ko">술맛 나는 여행 '주유천하2' (6회)
+방송 : 재방송
+회차 : 6회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">6</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217100000 +0900" stop="20261217110000 +0900" channel="중화TV.kr">
+    <title lang="ko">꿈속의 당신처럼 (22회)</title>
+    <desc lang="ko">꿈속의 당신처럼 (22회)
+방송 : 재방송
+회차 : 22회
+장르 : 드라마
+등급 : 15세 이상 관람가
+도성 최고의 악녀로 유명한 '섭상유'는 완벽한 외모에 황제의 신임까지 받는 '영옥헌'을 쫓아다니다 결...</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">22</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217110000 +0900" stop="20261217120000 +0900" channel="중화TV.kr">
+    <title lang="ko">꿈속의 당신처럼 (23회)</title>
+    <desc lang="ko">꿈속의 당신처럼 (23회)
+방송 : 재방송
+회차 : 23회
+장르 : 드라마
+등급 : 15세 이상 관람가
+도성 최고의 악녀로 유명한 '섭상유'는 완벽한 외모에 황제의 신임까지 받는 '영옥헌'을 쫓아다니다 결...</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">23</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217120000 +0900" stop="20261217130000 +0900" channel="중화TV.kr">
+    <title lang="ko">우리들의 1999 (26회)</title>
+    <desc lang="ko">우리들의 1999 (26회)
+방송 : 재방송
+회차 : 26회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">26</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217130000 +0900" stop="20261217140000 +0900" channel="중화TV.kr">
+    <title lang="ko">장상사 (7회)</title>
+    <desc lang="ko">장상사 (7회)
+방송 : 재방송
+회차 : 7회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">7</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217140000 +0900" stop="20261217150000 +0900" channel="중화TV.kr">
+    <title lang="ko">장상사 (8회)</title>
+    <desc lang="ko">장상사 (8회)
+방송 : 재방송
+회차 : 8회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">8</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217150000 +0900" stop="20261217160000 +0900" channel="중화TV.kr">
+    <title lang="ko">강희암행록3 (9회)</title>
+    <desc lang="ko">강희암행록3 (9회)
+방송 : 재방송
+회차 : 9회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">9</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217160000 +0900" stop="20261217170000 +0900" channel="중화TV.kr">
+    <title lang="ko">강희암행록3 (10회)</title>
+    <desc lang="ko">강희암행록3 (10회)
+방송 : 재방송
+회차 : 10회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">10</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217170000 +0900" stop="20261217180000 +0900" channel="중화TV.kr">
+    <title lang="ko">엉망진창 춘가네 (16회)</title>
+    <desc lang="ko">엉망진창 춘가네 (16회)
+방송 : 재방송
+회차 : 16회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">16</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217180000 +0900" stop="20261217190000 +0900" channel="중화TV.kr">
+    <title lang="ko">엉망진창 춘가네 (17회)</title>
+    <desc lang="ko">엉망진창 춘가네 (17회)
+방송 : 재방송
+회차 : 17회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">17</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217190000 +0900" stop="20261217200000 +0900" channel="중화TV.kr">
+    <title lang="ko">양경십오일 (18회)</title>
+    <desc lang="ko">양경십오일 (18회)
+방송 : 재방송
+회차 : 18회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">18</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217200000 +0900" stop="20261217210000 +0900" channel="중화TV.kr">
+    <title lang="ko">양경십오일 (19회)</title>
+    <desc lang="ko">양경십오일 (19회)
+방송 : 재방송
+회차 : 19회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">19</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217210000 +0900" stop="20261217220000 +0900" channel="중화TV.kr">
+    <title lang="ko">양경십오일 (20회)</title>
+    <desc lang="ko">양경십오일 (20회)
+방송 : 재방송
+회차 : 20회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">20</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217220000 +0900" stop="20261217230000 +0900" channel="중화TV.kr">
+    <title lang="ko">가금채 (18회)</title>
+    <desc lang="ko">가금채 (18회)
+방송 : 재방송
+회차 : 18회
+장르 : 드라마
+등급 : 19세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">18</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>19세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217230000 +0900" stop="20261218000000 +0900" channel="중화TV.kr">
+    <title lang="ko">가금채 (19회)</title>
+    <desc lang="ko">가금채 (19회)
+회차 : 19회
+장르 : 드라마
+등급 : 19세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">19</episode-num>
+    <rating system="KR">
+      <value>19세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215000000 +0900" stop="20261215010000 +0900" channel="SBS골프.kr">
+    <title lang="ko">SBS골프 클리닉 스페셜 (2회)</title>
+    <sub-title lang="ko">고다영,나병관</sub-title>
+    <desc lang="ko">SBS골프 클리닉 스페셜 (2회)
+부제 : 고다영,나병관
+방송 : 재방송
+회차 : 2회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215010000 +0900" stop="20261215030000 +0900" channel="SBS골프.kr">
+    <title lang="ko">KLPGA 2026 제주공항렌트카 백제CC 점프투어</title>
+    <sub-title lang="ko">3차전</sub-title>
+    <desc lang="ko">KLPGA 2026 제주공항렌트카 백제CC 점프투어
+부제 : 3차전
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215030000 +0900" stop="20261215041000 +0900" channel="SBS골프.kr">
+    <title lang="ko">고려기프트 트롯팬덤 골프최강전 (16회)</title>
+    <sub-title lang="ko">최종</sub-title>
+    <desc lang="ko">고려기프트 트롯팬덤 골프최강전 (16회)
+부제 : 최종
+방송 : 재방송
+회차 : 16회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">16</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215041000 +0900" stop="20261215060000 +0900" channel="SBS골프.kr">
+    <title lang="ko">로테이션 게임 (8회)</title>
+    <desc lang="ko">로테이션 게임 (8회)
+방송 : 재방송
+회차 : 8회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">8</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215060000 +0900" stop="20261215082000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 KLPGA DB드림투어</title>
+    <sub-title lang="ko">13차전</sub-title>
+    <desc lang="ko">2026 KLPGA DB드림투어
+부제 : 13차전
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215082000 +0900" stop="20261215092000 +0900" channel="SBS골프.kr">
+    <title lang="ko">SBS골프 아카데미 스페셜 (24회)</title>
+    <sub-title lang="ko">문정현,홍순상</sub-title>
+    <desc lang="ko">SBS골프 아카데미 스페셜 (24회)
+부제 : 문정현,홍순상
+방송 : 재방송
+회차 : 24회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">24</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215092000 +0900" stop="20261215102000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 키움증권 고교동창 골프 최강전 (34회)</title>
+    <desc lang="ko">2026 키움증권 고교동창 골프 최강전 (34회)
+방송 : 재방송
+회차 : 34회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">34</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215102000 +0900" stop="20261215110000 +0900" channel="SBS골프.kr">
+    <title lang="ko">원 퍼트 프로젝트 : 10.8 스페셜 (1회)</title>
+    <desc lang="ko">원 퍼트 프로젝트 : 10.8 스페셜 (1회)
+방송 : 재방송
+회차 : 1회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">1</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215110000 +0900" stop="20261215142000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 KLPGA iM금융오픈</title>
+    <sub-title lang="ko">FR, 김민솔</sub-title>
+    <desc lang="ko">2026 KLPGA iM금융오픈
+부제 : FR, 김민솔
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215142000 +0900" stop="20261215150000 +0900" channel="SBS골프.kr">
+    <title lang="ko">Missing Piece12 (7회)</title>
+    <desc lang="ko">Missing Piece12 (7회)
+방송 : 재방송
+회차 : 7회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">7</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215150000 +0900" stop="20261215160000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 넥센 세인트나인 우리동호회 Masters (1회)</title>
+    <desc lang="ko">2026 넥센 세인트나인 우리동호회 Masters (1회)
+방송 : 재방송
+회차 : 1회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">1</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215160000 +0900" stop="20261215174000 +0900" channel="SBS골프.kr">
+    <title lang="ko">레인보우힐스 드림챌린지 2026 에피소드 2</title>
+    <desc lang="ko">레인보우힐스 드림챌린지 2026 에피소드 2
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215174000 +0900" stop="20261215182000 +0900" channel="SBS골프.kr">
+    <title lang="ko">EVERY SHOT (20회)</title>
+    <sub-title lang="ko">'2025 마스터스 : 로리 매킬로이</sub-title>
+    <desc lang="ko">EVERY SHOT (20회)
+부제 : '2025 마스터스 : 로리 매킬로이
+방송 : 재방송
+회차 : 20회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">20</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215182000 +0900" stop="20261215191000 +0900" channel="SBS골프.kr">
+    <title lang="ko">제2회 농협중앙회장배 농업인 파크골프 대회</title>
+    <desc lang="ko">제2회 농협중앙회장배 농업인 파크골프 대회
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215191000 +0900" stop="20261215214000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 KLPGA 이스트원오션비치 챔피언스투어</title>
+    <sub-title lang="ko">8차전</sub-title>
+    <desc lang="ko">2026 KLPGA 이스트원오션비치 챔피언스투어
+부제 : 8차전
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215214000 +0900" stop="20261215223000 +0900" channel="SBS골프.kr">
+    <title lang="ko">SBS골프 아카데미 스페셜 (25회)</title>
+    <sub-title lang="ko">고윤성,전지희</sub-title>
+    <desc lang="ko">SBS골프 아카데미 스페셜 (25회)
+부제 : 고윤성,전지희
+방송 : 재방송
+회차 : 25회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">25</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215223000 +0900" stop="20261215234000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 키움증권 고교동창 골프 최강전 (35회)</title>
+    <sub-title lang="ko">경남정보고 vs 여수고, 결승후반</sub-title>
+    <desc lang="ko">2026 키움증권 고교동창 골프 최강전 (35회)
+부제 : 경남정보고 vs 여수고, 결승후반
+회차 : 35회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">35</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215234000 +0900" stop="20261216010000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 KLPGA 대보 하우스디 챔피언십 하이라이트</title>
+    <sub-title lang="ko">유현조</sub-title>
+    <desc lang="ko">2026 KLPGA 대보 하우스디 챔피언십 하이라이트
+부제 : 유현조
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216010000 +0900" stop="20261216030000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 KLPGA 그랜드CC삼대인 홍삼볼 점프투어</title>
+    <sub-title lang="ko">15차전</sub-title>
+    <desc lang="ko">2026 KLPGA 그랜드CC삼대인 홍삼볼 점프투어
+부제 : 15차전
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216030000 +0900" stop="20261216040000 +0900" channel="SBS골프.kr">
+    <title lang="ko">파워 X 골프 (1회)</title>
+    <desc lang="ko">파워 X 골프 (1회)
+방송 : 재방송
+회차 : 1회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">1</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216040000 +0900" stop="20261216060000 +0900" channel="SBS골프.kr">
+    <title lang="ko">로테이션 게임 (9회)</title>
+    <desc lang="ko">로테이션 게임 (9회)
+방송 : 재방송
+회차 : 9회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">9</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216060000 +0900" stop="20261216083000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 KLPGA 이스트원오션비치 드림투어</title>
+    <sub-title lang="ko">16차전</sub-title>
+    <desc lang="ko">2026 KLPGA 이스트원오션비치 드림투어
+부제 : 16차전
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216083000 +0900" stop="20261216093000 +0900" channel="SBS골프.kr">
+    <title lang="ko">SBS골프 아카데미 스페셜 (25회)</title>
+    <sub-title lang="ko">고윤성,전지희</sub-title>
+    <desc lang="ko">SBS골프 아카데미 스페셜 (25회)
+부제 : 고윤성,전지희
+방송 : 재방송
+회차 : 25회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">25</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216093000 +0900" stop="20261216103000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 키움증권 고교동창 골프 최강전 (35회)</title>
+    <desc lang="ko">2026 키움증권 고교동창 골프 최강전 (35회)
+방송 : 재방송
+회차 : 35회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">35</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216103000 +0900" stop="20261216110000 +0900" channel="SBS골프.kr">
+    <title lang="ko">원 퍼트 프로젝트 스페셜 (2회)</title>
+    <desc lang="ko">원 퍼트 프로젝트 스페셜 (2회)
+방송 : 재방송
+회차 : 2회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216110000 +0900" stop="20261216143000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 KLPGA 제1회 DB 위민스 챔피언십</title>
+    <sub-title lang="ko">FR, 유현조</sub-title>
+    <desc lang="ko">2026 KLPGA 제1회 DB 위민스 챔피언십
+부제 : FR, 유현조
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216143000 +0900" stop="20261216150000 +0900" channel="SBS골프.kr">
+    <title lang="ko">Missing Piece12 (8회)</title>
+    <desc lang="ko">Missing Piece12 (8회)
+방송 : 재방송
+회차 : 8회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">8</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216150000 +0900" stop="20261216160000 +0900" channel="SBS골프.kr">
+    <title lang="ko">SBS골프 아카데미 스페셜 (25회)</title>
+    <sub-title lang="ko">고윤성,전지희</sub-title>
+    <desc lang="ko">SBS골프 아카데미 스페셜 (25회)
+부제 : 고윤성,전지희
+방송 : 재방송
+회차 : 25회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">25</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216160000 +0900" stop="20261216180000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2025 골프존 차이나오픈</title>
+    <sub-title lang="ko">자오쯔쉬 우승, 최운정 3위</sub-title>
+    <desc lang="ko">2025 골프존 차이나오픈
+부제 : 자오쯔쉬 우승, 최운정 3위
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216180000 +0900" stop="20261216190000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 키움증권 고교동창 골프 최강전 (35회)</title>
+    <desc lang="ko">2026 키움증권 고교동창 골프 최강전 (35회)
+방송 : 재방송
+회차 : 35회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">35</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216190000 +0900" stop="20261216213000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 KLPGA 포인트 대리운전 챔피언스 투어</title>
+    <sub-title lang="ko">9차전, 이정은3 vs 최혜정</sub-title>
+    <desc lang="ko">2026 KLPGA 포인트 대리운전 챔피언스 투어
+부제 : 9차전, 이정은3 vs 최혜정
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216213000 +0900" stop="20261216223000 +0900" channel="SBS골프.kr">
+    <title lang="ko">SBS골프 아카데미 스페셜 (26회)</title>
+    <sub-title lang="ko">최형규,백규정</sub-title>
+    <desc lang="ko">SBS골프 아카데미 스페셜 (26회)
+부제 : 최형규,백규정
+회차 : 26회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">26</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216223000 +0900" stop="20261217010000 +0900" channel="SBS골프.kr">
+    <title lang="ko">백송홀딩스컵 2026 김효주 INVITATIONAL with 부산일보</title>
+    <sub-title lang="ko">DAY2</sub-title>
+    <desc lang="ko">백송홀딩스컵 2026 김효주 INVITATIONAL with 부산일보
+부제 : DAY2
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217010000 +0900" stop="20261217030000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 KLPGA 그랜드CC삼대인 홍삼볼 점프투어</title>
+    <sub-title lang="ko">16차전</sub-title>
+    <desc lang="ko">2026 KLPGA 그랜드CC삼대인 홍삼볼 점프투어
+부제 : 16차전
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217030000 +0900" stop="20261217040000 +0900" channel="SBS골프.kr">
+    <title lang="ko">파워 X 골프 (2회)</title>
+    <desc lang="ko">파워 X 골프 (2회)
+방송 : 재방송
+회차 : 2회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217040000 +0900" stop="20261217060000 +0900" channel="SBS골프.kr">
+    <title lang="ko">로테이션 게임 (10회)</title>
+    <desc lang="ko">로테이션 게임 (10회)
+방송 : 재방송
+회차 : 10회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">10</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217060000 +0900" stop="20261217083000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 KLPGA DB드림투어</title>
+    <sub-title lang="ko">18차전</sub-title>
+    <desc lang="ko">2026 KLPGA DB드림투어
+부제 : 18차전
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217083000 +0900" stop="20261217093000 +0900" channel="SBS골프.kr">
+    <title lang="ko">SBS골프 아카데미 스페셜 (26회)</title>
+    <sub-title lang="ko">최형규,백규정</sub-title>
+    <desc lang="ko">SBS골프 아카데미 스페셜 (26회)
+부제 : 최형규,백규정
+방송 : 재방송
+회차 : 26회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">26</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217093000 +0900" stop="20261217110000 +0900" channel="SBS골프.kr">
+    <title lang="ko">참마루건설배 제17회 KMAGF 미드아마 챔피언십</title>
+    <desc lang="ko">참마루건설배 제17회 KMAGF 미드아마 챔피언십
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217110000 +0900" stop="20261217120000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 키움증권 고교동창 골프 최강전 (35회)</title>
+    <desc lang="ko">2026 키움증권 고교동창 골프 최강전 (35회)
+방송 : 재방송
+회차 : 35회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">35</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217120000 +0900" stop="20261217150000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 골프존 차이나 오픈</title>
+    <sub-title lang="ko">1R</sub-title>
+    <desc lang="ko">2026 골프존 차이나 오픈
+부제 : 1R
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217150000 +0900" stop="20261217180000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 골프존 차이나 오픈</title>
+    <sub-title lang="ko">1R</sub-title>
+    <desc lang="ko">2026 골프존 차이나 오픈
+부제 : 1R
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217180000 +0900" stop="20261217203000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 KLPGA 하나금융그룹 챔피언십</title>
+    <sub-title lang="ko">FR, 김민선7</sub-title>
+    <desc lang="ko">2026 KLPGA 하나금융그룹 챔피언십
+부제 : FR, 김민선7
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217203000 +0900" stop="20261217213000 +0900" channel="SBS골프.kr">
+    <title lang="ko">SBS골프 클리닉 스페셜 (3회)</title>
+    <sub-title lang="ko">안예인,나병관</sub-title>
+    <desc lang="ko">SBS골프 클리닉 스페셜 (3회)
+부제 : 안예인,나병관
+회차 : 3회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">3</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217213000 +0900" stop="20261218000000 +0900" channel="SBS골프.kr">
+    <title lang="ko">2026 골프존 차이나 오픈</title>
+    <sub-title lang="ko">1R</sub-title>
+    <desc lang="ko">2026 골프존 차이나 오픈
+부제 : 1R
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215013000 +0900" stop="20261215040000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 제네시스 챔피언십</title>
+    <sub-title lang="ko">FR, 가쓰라가와 유토</sub-title>
+    <desc lang="ko">2026 제네시스 챔피언십
+부제 : FR, 가쓰라가와 유토
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215040000 +0900" stop="20261215063000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2025 KLPGA iM금융오픈 2025</title>
+    <sub-title lang="ko">2R</sub-title>
+    <desc lang="ko">2025 KLPGA iM금융오픈 2025
+부제 : 2R
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215063000 +0900" stop="20261215073000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">제2회 DB증권 직장인 골프 챔피언십 (3회)</title>
+    <desc lang="ko">제2회 DB증권 직장인 골프 챔피언십 (3회)
+방송 : 재방송
+회차 : 3회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">3</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215073000 +0900" stop="20261215083000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">제2회 DB증권 직장인 골프 챔피언십 (4회)</title>
+    <desc lang="ko">제2회 DB증권 직장인 골프 챔피언십 (4회)
+방송 : 재방송
+회차 : 4회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">4</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215083000 +0900" stop="20261215100000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 PLK CUP 쌍쌍골프</title>
+    <desc lang="ko">2026 PLK CUP 쌍쌍골프
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215100000 +0900" stop="20261215110000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">SBS골프 클리닉 스페셜 (2회)</title>
+    <desc lang="ko">SBS골프 클리닉 스페셜 (2회)
+회차 : 2회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">2</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215110000 +0900" stop="20261215130000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 KPGA 챔피언스투어 제5회 참마루건설 시니어 오픈</title>
+    <desc lang="ko">2026 KPGA 챔피언스투어 제5회 참마루건설 시니어 오픈
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215130000 +0900" stop="20261215140000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 KPGA 주니어리그 스킬스챌린지</title>
+    <desc lang="ko">2026 KPGA 주니어리그 스킬스챌린지
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215140000 +0900" stop="20261215143000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">미쓰 제로 (2회)</title>
+    <desc lang="ko">미쓰 제로 (2회)
+방송 : 재방송
+회차 : 2회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215143000 +0900" stop="20261215170000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2024 KPGA 투어 제14회 데상트코리아 매치플레이</title>
+    <sub-title lang="ko">4강전/결승전, 김민규</sub-title>
+    <desc lang="ko">2024 KPGA 투어 제14회 데상트코리아 매치플레이
+부제 : 4강전/결승전, 김민규
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215170000 +0900" stop="20261215183000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">SBS 골프 아카데미 스페셜</title>
+    <sub-title lang="ko">드라이버 레슨 몰아보기</sub-title>
+    <desc lang="ko">SBS 골프 아카데미 스페셜
+부제 : 드라이버 레슨 몰아보기
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215183000 +0900" stop="20261215200000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">골프에 반하다 모두가 반한 순간 (1회)</title>
+    <sub-title lang="ko">강다나,박진이,지승은-해남 파인비치</sub-title>
+    <desc lang="ko">골프에 반하다 모두가 반한 순간 (1회)
+부제 : 강다나,박진이,지승은-해남 파인비치
+방송 : 재방송
+회차 : 1회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">1</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215200000 +0900" stop="20261215213000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">레인보우힐스 드림챌린지 2026 에피소드 2</title>
+    <desc lang="ko">레인보우힐스 드림챌린지 2026 에피소드 2
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215213000 +0900" stop="20261215220000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">나병관의 무릎탁 레슨 (2회)</title>
+    <desc lang="ko">나병관의 무릎탁 레슨 (2회)
+방송 : 재방송
+회차 : 2회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215220000 +0900" stop="20261215230000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">골프도,여행도 in 베트남 (7회)</title>
+    <desc lang="ko">골프도,여행도 in 베트남 (7회)
+방송 : 재방송
+회차 : 7회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">7</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215230000 +0900" stop="20261216013000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 LET 아람코 코리아 챔피언십</title>
+    <sub-title lang="ko">FR</sub-title>
+    <desc lang="ko">2026 LET 아람코 코리아 챔피언십
+부제 : FR
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216013000 +0900" stop="20261216040000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 KPGA투어 제42회 신한동해오픈</title>
+    <sub-title lang="ko">FR, 스나가와 고스케</sub-title>
+    <desc lang="ko">2026 KPGA투어 제42회 신한동해오픈
+부제 : FR, 스나가와 고스케
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216040000 +0900" stop="20261216060000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2025 KLPGA iM금융오픈 2025</title>
+    <sub-title lang="ko">3R</sub-title>
+    <desc lang="ko">2025 KLPGA iM금융오픈 2025
+부제 : 3R
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216060000 +0900" stop="20261216063000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">나병관의 무릎탁 레슨 (3회)</title>
+    <desc lang="ko">나병관의 무릎탁 레슨 (3회)
+방송 : 재방송
+회차 : 3회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">3</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216063000 +0900" stop="20261216073000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 벤제프 클럽챔피언십 (1회)</title>
+    <desc lang="ko">2026 벤제프 클럽챔피언십 (1회)
+방송 : 재방송
+회차 : 1회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">1</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216073000 +0900" stop="20261216083000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 벤제프 클럽챔피언십 (2회)</title>
+    <desc lang="ko">2026 벤제프 클럽챔피언십 (2회)
+방송 : 재방송
+회차 : 2회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216083000 +0900" stop="20261216100000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">레인보우힐스 드림챌린지 2026 에피소드 2</title>
+    <desc lang="ko">레인보우힐스 드림챌린지 2026 에피소드 2
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216100000 +0900" stop="20261216110000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">SBS 골프 아카데미 스페셜 (23회)</title>
+    <desc lang="ko">SBS 골프 아카데미 스페셜 (23회)
+회차 : 23회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">23</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216110000 +0900" stop="20261216130000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 KPGA 챔피언스투어 KPGA 레전드 클래식 시리즈 2</title>
+    <desc lang="ko">2026 KPGA 챔피언스투어 KPGA 레전드 클래식 시리즈 2
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216130000 +0900" stop="20261216140000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">SBS골프 클리닉 스페셜 (2회)</title>
+    <desc lang="ko">SBS골프 클리닉 스페셜 (2회)
+방송 : 재방송
+회차 : 2회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216140000 +0900" stop="20261216143000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">미쓰 제로 (3회)</title>
+    <desc lang="ko">미쓰 제로 (3회)
+방송 : 재방송
+회차 : 3회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">3</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216143000 +0900" stop="20261216170000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2024 KPGA투어 비즈플레이-원더클럽 오픈 with 클럽72</title>
+    <sub-title lang="ko">FR, 허인회</sub-title>
+    <desc lang="ko">2024 KPGA투어 비즈플레이-원더클럽 오픈 with 클럽72
+부제 : FR, 허인회
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216170000 +0900" stop="20261216183000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">SBS 골프 아카데미 스페셜</title>
+    <sub-title lang="ko">비거리 레슨 몰아보기</sub-title>
+    <desc lang="ko">SBS 골프 아카데미 스페셜
+부제 : 비거리 레슨 몰아보기
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216183000 +0900" stop="20261216200000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">골프에 반하다 모두가 반한 순간 (2회)</title>
+    <sub-title lang="ko">강다나,박진이,지승은-해남 파인비치</sub-title>
+    <desc lang="ko">골프에 반하다 모두가 반한 순간 (2회)
+부제 : 강다나,박진이,지승은-해남 파인비치
+방송 : 재방송
+회차 : 2회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">2</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216200000 +0900" stop="20261216210000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 KPGA 주니어리그 스킬스챌린지</title>
+    <desc lang="ko">2026 KPGA 주니어리그 스킬스챌린지
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216210000 +0900" stop="20261216220000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 키움증권 고교동창 골프 최강전 (34회)</title>
+    <desc lang="ko">2026 키움증권 고교동창 골프 최강전 (34회)
+회차 : 34회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">34</episode-num>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216220000 +0900" stop="20261216230000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">골프도,여행도 in 베트남 (8회)</title>
+    <desc lang="ko">골프도,여행도 in 베트남 (8회)
+방송 : 재방송
+회차 : 8회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">8</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216230000 +0900" stop="20261217013000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 롯데렌터카 WGTOUR 챔피언십</title>
+    <desc lang="ko">2026 롯데렌터카 WGTOUR 챔피언십
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217013000 +0900" stop="20261217040000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 KPGA투어 골프존 오픈</title>
+    <sub-title lang="ko">FR, 신상훈</sub-title>
+    <desc lang="ko">2026 KPGA투어 골프존 오픈
+부제 : FR, 신상훈
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217040000 +0900" stop="20261217063000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2025 KLPGA iM금융오픈 2025</title>
+    <sub-title lang="ko">FR, 김민주</sub-title>
+    <desc lang="ko">2025 KLPGA iM금융오픈 2025
+부제 : FR, 김민주
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217063000 +0900" stop="20261217073000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 벤제프 클럽챔피언십 (3회)</title>
+    <desc lang="ko">2026 벤제프 클럽챔피언십 (3회)
+방송 : 재방송
+회차 : 3회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">3</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217073000 +0900" stop="20261217083000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 벤제프 클럽챔피언십 (4회)</title>
+    <desc lang="ko">2026 벤제프 클럽챔피언십 (4회)
+방송 : 재방송
+회차 : 4회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">4</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217083000 +0900" stop="20261217093000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 KPGA 주니어리그 스킬스챌린지</title>
+    <desc lang="ko">2026 KPGA 주니어리그 스킬스챌린지
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217093000 +0900" stop="20261217100000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">Missing Piece12 (11회)</title>
+    <desc lang="ko">Missing Piece12 (11회)
+방송 : 재방송
+회차 : 11회
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">11</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217100000 +0900" stop="20261217120000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2025 골프존 차이나오픈</title>
+    <desc lang="ko">2025 골프존 차이나오픈
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217120000 +0900" stop="20261217150000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 골프존 차이나 오픈</title>
+    <sub-title lang="ko">1R</sub-title>
+    <desc lang="ko">2026 골프존 차이나 오픈
+부제 : 1R
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217150000 +0900" stop="20261217180000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 골프존 차이나 오픈</title>
+    <sub-title lang="ko">1R</sub-title>
+    <desc lang="ko">2026 골프존 차이나 오픈
+부제 : 1R
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217180000 +0900" stop="20261217213000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2026 골프존 차이나 오픈</title>
+    <sub-title lang="ko">1R</sub-title>
+    <desc lang="ko">2026 골프존 차이나 오픈
+부제 : 1R
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217213000 +0900" stop="20261218000000 +0900" channel="SBS골프2.kr">
+    <title lang="ko">2023 KPGA투어 제66회 KPGA선수권대회 with A-ONE CC</title>
+    <sub-title lang="ko">FR, 최승빈</sub-title>
+    <desc lang="ko">2023 KPGA투어 제66회 KPGA선수권대회 with A-ONE CC
+부제 : FR, 최승빈
+방송 : 재방송
+장르 : 스포츠
+등급 : 전체 관람가</desc>
+    <category lang="ko">스포츠</category>
+    <category lang="en">Sports</category>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
     </rating>
   </programme>
 </tv>
