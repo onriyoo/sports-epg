@@ -688,6 +688,13 @@
     <display-name>972 SBS Golf2</display-name>
     <display-name>972 SK</display-name>
   </channel>
+  <channel id="KBS드라마.kr">
+    <display-name>KBS 드라마</display-name>
+    <display-name>SK</display-name>
+    <display-name>30</display-name>
+    <display-name>30 KBS 드라마</display-name>
+    <display-name>30 SK</display-name>
+  </channel>
   <programme start="20261204010000 +0900" stop="20261204023000 +0900" channel="JTBC SPORTS">
     <title lang="ko">26-27 IBSF 봅슬레이 스켈레톤 월드컵 (재)</title>
     <sub-title lang="ko">남자 2인승 봅슬레이 1차, 알텐베르크, 독일</sub-title>
@@ -268926,6 +268933,968 @@ TOP6 가 특정 시간 동안 전국 각지에서 걸려온 전화를 통해 신
     <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
+    </rating>
+  </programme>
+<programme start="20261215002000 +0900" stop="20261215013000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">차트를 달리는 남자 (514회)</title>
+    <desc lang="ko">차트를 달리는 남자 (514회)
+방송 : 재방송
+회차 : 514회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">514</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215013000 +0900" stop="20261215024500 +0900" channel="KBS드라마.kr">
+    <title lang="ko">1박 2일 시즌4 (354회)</title>
+    <desc lang="ko">1박 2일 시즌4 (354회)
+회차 : 354회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">354</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215024500 +0900" stop="20261215035000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">영화가 좋다 (1035회)</title>
+    <desc lang="ko">영화가 좋다 (1035회)
+방송 : 재방송
+회차 : 1035회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">1035</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215035000 +0900" stop="20261215045500 +0900" channel="KBS드라마.kr">
+    <title lang="ko">걸어서 세계속으로 트래블홀릭 (63회)</title>
+    <sub-title lang="ko">태국 북동부 &amp; 인도네시아</sub-title>
+    <desc lang="ko">걸어서 세계속으로 트래블홀릭 (63회)
+부제 : 태국 북동부 &amp; 인도네시아
+방송 : 재방송
+회차 : 63회
+장르 : 시사/다큐
+등급 : 전체 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">63</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215045500 +0900" stop="20261215052500 +0900" channel="KBS드라마.kr">
+    <title lang="ko">엄마가 미쳤어요 (52회)</title>
+    <desc lang="ko">엄마가 미쳤어요 (52회)
+방송 : 재방송
+회차 : 52회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">52</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215052500 +0900" stop="20261215060000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">엄마가 미쳤어요 (53회)</title>
+    <desc lang="ko">엄마가 미쳤어요 (53회)
+방송 : 재방송
+회차 : 53회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">53</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215060000 +0900" stop="20261215063000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">엄마가 미쳤어요 (54회)</title>
+    <desc lang="ko">엄마가 미쳤어요 (54회)
+방송 : 재방송
+회차 : 54회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">54</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215063000 +0900" stop="20261215071000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">엄마가 미쳤어요 (55회)</title>
+    <desc lang="ko">엄마가 미쳤어요 (55회)
+회차 : 55회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">55</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215071000 +0900" stop="20261215074500 +0900" channel="KBS드라마.kr">
+    <title lang="ko">욕망의 덫 (75회)</title>
+    <desc lang="ko">욕망의 덫 (75회)
+방송 : 재방송
+회차 : 75회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">75</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215074500 +0900" stop="20261215083500 +0900" channel="KBS드라마.kr">
+    <title lang="ko">욕망의 덫 (76회)</title>
+    <desc lang="ko">욕망의 덫 (76회)
+방송 : 재방송
+회차 : 76회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">76</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215083500 +0900" stop="20261215090500 +0900" channel="KBS드라마.kr">
+    <title lang="ko">욕망의 덫 (77회)</title>
+    <desc lang="ko">욕망의 덫 (77회)
+방송 : 재방송
+회차 : 77회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">77</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215090500 +0900" stop="20261215095500 +0900" channel="KBS드라마.kr">
+    <title lang="ko">욕망의 덫 (78회)</title>
+    <desc lang="ko">욕망의 덫 (78회)
+회차 : 78회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">78</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215095500 +0900" stop="20261215112500 +0900" channel="KBS드라마.kr">
+    <title lang="ko">사장님 귀는 당나귀 귀 (385회)</title>
+    <desc lang="ko">사장님 귀는 당나귀 귀 (385회)
+회차 : 385회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">385</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215112500 +0900" stop="20261215125000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">슈퍼맨이 돌아왔다 (646회)</title>
+    <sub-title lang="ko">꿈꾸던 어른이 되었나요?</sub-title>
+    <desc lang="ko">슈퍼맨이 돌아왔다 (646회)
+부제 : 꿈꾸던 어른이 되었나요?
+방송 : 재방송
+회차 : 646회
+장르 : 예능
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">646</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215125000 +0900" stop="20261215141500 +0900" channel="KBS드라마.kr">
+    <title lang="ko">사랑이 온다 (38회)</title>
+    <desc lang="ko">사랑이 온다 (38회)
+방송 : 재방송
+회차 : 38회
+장르 : 드라마
+등급 : 15세 이상 관람가
+깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">38</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215141500 +0900" stop="20261215153500 +0900" channel="KBS드라마.kr">
+    <title lang="ko">사랑이 온다 (39회)</title>
+    <desc lang="ko">사랑이 온다 (39회)
+방송 : 재방송
+회차 : 39회
+장르 : 드라마
+등급 : 15세 이상 관람가
+깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">39</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215153500 +0900" stop="20261215171500 +0900" channel="KBS드라마.kr">
+    <title lang="ko">계약결혼 (11회)</title>
+    <desc lang="ko">계약결혼 (11회)
+방송 : 재방송
+회차 : 11회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">11</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215171500 +0900" stop="20261215184000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">말자쇼 (47회)</title>
+    <desc lang="ko">말자쇼 (47회)
+회차 : 47회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">47</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215184000 +0900" stop="20261215200000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">이십세기 힛-트쏭 (337회)</title>
+    <desc lang="ko">이십세기 힛-트쏭 (337회)
+방송 : 재방송
+회차 : 337회
+장르 : 음악
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">음악</category>
+    <category lang="en">Music / Ballet / Dance</category>
+    <episode-num system="onscreen">337</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215200000 +0900" stop="20261215211000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">차트를 달리는 남자 (514회)</title>
+    <desc lang="ko">차트를 달리는 남자 (514회)
+방송 : 재방송
+회차 : 514회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">514</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215211000 +0900" stop="20261215222500 +0900" channel="KBS드라마.kr">
+    <title lang="ko">무엇이든 물어보살 (394회)</title>
+    <desc lang="ko">무엇이든 물어보살 (394회)
+회차 : 394회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">394</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261215222500 +0900" stop="20261216000000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">계약결혼 (12회)</title>
+    <desc lang="ko">계약결혼 (12회)
+회차 : 12회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">12</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216000000 +0900" stop="20261216014000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">계약결혼 (12회)</title>
+    <desc lang="ko">계약결혼 (12회)
+방송 : 재방송
+회차 : 12회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">12</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216014000 +0900" stop="20261216030000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">사장님 귀는 당나귀 귀 (385회)</title>
+    <desc lang="ko">사장님 귀는 당나귀 귀 (385회)
+방송 : 재방송
+회차 : 385회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">385</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216030000 +0900" stop="20261216035000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">스모킹 건 (168회)</title>
+    <desc lang="ko">스모킹 건 (168회)
+방송 : 재방송
+회차 : 168회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">168</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216035000 +0900" stop="20261216050000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">걸어서 세계속으로 트래블홀릭 (64회)</title>
+    <sub-title lang="ko">싱가포르 &amp; 동말레이시아</sub-title>
+    <desc lang="ko">걸어서 세계속으로 트래블홀릭 (64회)
+부제 : 싱가포르 &amp; 동말레이시아
+방송 : 재방송
+회차 : 64회
+장르 : 시사/다큐
+등급 : 전체 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">64</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216050000 +0900" stop="20261216053000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">엄마가 미쳤어요 (53회)</title>
+    <desc lang="ko">엄마가 미쳤어요 (53회)
+방송 : 재방송
+회차 : 53회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">53</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216053000 +0900" stop="20261216061000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">엄마가 미쳤어요 (54회)</title>
+    <desc lang="ko">엄마가 미쳤어요 (54회)
+방송 : 재방송
+회차 : 54회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">54</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216061000 +0900" stop="20261216064000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">엄마가 미쳤어요 (55회)</title>
+    <desc lang="ko">엄마가 미쳤어요 (55회)
+방송 : 재방송
+회차 : 55회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">55</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216064000 +0900" stop="20261216072000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">엄마가 미쳤어요 (56회)</title>
+    <desc lang="ko">엄마가 미쳤어요 (56회)
+회차 : 56회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">56</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216072000 +0900" stop="20261216080000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">욕망의 덫 (76회)</title>
+    <desc lang="ko">욕망의 덫 (76회)
+방송 : 재방송
+회차 : 76회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">76</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216080000 +0900" stop="20261216084000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">욕망의 덫 (77회)</title>
+    <desc lang="ko">욕망의 덫 (77회)
+방송 : 재방송
+회차 : 77회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">77</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216084000 +0900" stop="20261216092000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">욕망의 덫 (78회)</title>
+    <desc lang="ko">욕망의 덫 (78회)
+방송 : 재방송
+회차 : 78회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">78</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216092000 +0900" stop="20261216100000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">욕망의 덫 (79회)</title>
+    <desc lang="ko">욕망의 덫 (79회)
+회차 : 79회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">79</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216100000 +0900" stop="20261216112000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">사랑이 온다 (38회)</title>
+    <desc lang="ko">사랑이 온다 (38회)
+방송 : 재방송
+회차 : 38회
+장르 : 드라마
+등급 : 15세 이상 관람가
+깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">38</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216112000 +0900" stop="20261216124000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">사랑이 온다 (39회)</title>
+    <desc lang="ko">사랑이 온다 (39회)
+방송 : 재방송
+회차 : 39회
+장르 : 드라마
+등급 : 15세 이상 관람가
+깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">39</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216124000 +0900" stop="20261216140000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">옥탑방의 문제아들 (338회)</title>
+    <desc lang="ko">옥탑방의 문제아들 (338회)
+회차 : 338회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">338</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216140000 +0900" stop="20261216152000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">문무 (9회)</title>
+    <desc lang="ko">문무 (9회)
+방송 : 재방송
+회차 : 9회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">9</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216152000 +0900" stop="20261216164000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">문무 (10회)</title>
+    <desc lang="ko">문무 (10회)
+방송 : 재방송
+회차 : 10회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">10</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216164000 +0900" stop="20261216174000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">스모킹 건 (169회)</title>
+    <desc lang="ko">스모킹 건 (169회)
+회차 : 169회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">169</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216174000 +0900" stop="20261216190000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">옥탑방의 문제아들 (338회)</title>
+    <desc lang="ko">옥탑방의 문제아들 (338회)
+방송 : 재방송
+회차 : 338회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">338</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216190000 +0900" stop="20261216204000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">계약결혼 (12회)</title>
+    <desc lang="ko">계약결혼 (12회)
+방송 : 재방송
+회차 : 12회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">12</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216204000 +0900" stop="20261216220000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">문무 (9회)</title>
+    <desc lang="ko">문무 (9회)
+방송 : 재방송
+회차 : 9회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">9</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216220000 +0900" stop="20261216232000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">문무 (10회)</title>
+    <desc lang="ko">문무 (10회)
+방송 : 재방송
+회차 : 10회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">10</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216232000 +0900" stop="20261217004000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">이십세기 힛-트쏭 (342회)</title>
+    <desc lang="ko">이십세기 힛-트쏭 (342회)
+방송 : 재방송
+회차 : 342회
+장르 : 음악
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">음악</category>
+    <category lang="en">Music / Ballet / Dance</category>
+    <episode-num system="onscreen">342</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217004000 +0900" stop="20261217022000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">계약결혼 (12회)</title>
+    <desc lang="ko">계약결혼 (12회)
+방송 : 재방송
+회차 : 12회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">12</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217022000 +0900" stop="20261217040000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">불후의 명곡 (784회)</title>
+    <desc lang="ko">불후의 명곡 (784회)
+회차 : 784회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">784</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217040000 +0900" stop="20261217050000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">걸어서 세계속으로 트래블홀릭 (65회)</title>
+    <sub-title lang="ko">방글라데시 &amp; 인도</sub-title>
+    <desc lang="ko">걸어서 세계속으로 트래블홀릭 (65회)
+부제 : 방글라데시 &amp; 인도
+방송 : 재방송
+회차 : 65회
+장르 : 시사/다큐
+등급 : 전체 관람가</desc>
+    <category lang="ko">시사/다큐</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">65</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217050000 +0900" stop="20261217053000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">엄마가 미쳤어요 (54회)</title>
+    <desc lang="ko">엄마가 미쳤어요 (54회)
+방송 : 재방송
+회차 : 54회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">54</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217053000 +0900" stop="20261217061000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">엄마가 미쳤어요 (55회)</title>
+    <desc lang="ko">엄마가 미쳤어요 (55회)
+방송 : 재방송
+회차 : 55회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">55</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217061000 +0900" stop="20261217064000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">엄마가 미쳤어요 (56회)</title>
+    <desc lang="ko">엄마가 미쳤어요 (56회)
+방송 : 재방송
+회차 : 56회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">56</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217064000 +0900" stop="20261217072000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">엄마가 미쳤어요 (57회)</title>
+    <desc lang="ko">엄마가 미쳤어요 (57회)
+회차 : 57회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">57</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217072000 +0900" stop="20261217080000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">욕망의 덫 (77회)</title>
+    <desc lang="ko">욕망의 덫 (77회)
+방송 : 재방송
+회차 : 77회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">77</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217080000 +0900" stop="20261217084000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">욕망의 덫 (78회)</title>
+    <desc lang="ko">욕망의 덫 (78회)
+방송 : 재방송
+회차 : 78회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">78</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217084000 +0900" stop="20261217092000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">욕망의 덫 (79회)</title>
+    <desc lang="ko">욕망의 덫 (79회)
+방송 : 재방송
+회차 : 79회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">79</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217092000 +0900" stop="20261217100000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">욕망의 덫 (80회)</title>
+    <desc lang="ko">욕망의 덫 (80회)
+회차 : 80회
+장르 : 드라마
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">80</episode-num>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217100000 +0900" stop="20261217112000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">말자쇼 (47회)</title>
+    <desc lang="ko">말자쇼 (47회)
+방송 : 재방송
+회차 : 47회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">47</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217112000 +0900" stop="20261217124000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">옥탑방의 문제아들 (338회)</title>
+    <desc lang="ko">옥탑방의 문제아들 (338회)
+방송 : 재방송
+회차 : 338회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">338</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217124000 +0900" stop="20261217140000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">사랑이 온다 (38회)</title>
+    <desc lang="ko">사랑이 온다 (38회)
+방송 : 재방송
+회차 : 38회
+장르 : 드라마
+등급 : 15세 이상 관람가
+깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">38</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217140000 +0900" stop="20261217152000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">사랑이 온다 (39회)</title>
+    <desc lang="ko">사랑이 온다 (39회)
+방송 : 재방송
+회차 : 39회
+장르 : 드라마
+등급 : 15세 이상 관람가
+깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마</desc>
+    <category lang="ko">드라마</category>
+    <category lang="en">Movie / Drama</category>
+    <episode-num system="onscreen">39</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217152000 +0900" stop="20261217170000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">계약결혼 (12회)</title>
+    <desc lang="ko">계약결혼 (12회)
+방송 : 재방송
+회차 : 12회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">12</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217170000 +0900" stop="20261217182000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">슈퍼맨이 돌아왔다 (647회)</title>
+    <desc lang="ko">슈퍼맨이 돌아왔다 (647회)
+회차 : 647회
+장르 : 예능
+등급 : 12세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">647</episode-num>
+    <rating system="KR">
+      <value>12세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217182000 +0900" stop="20261217194000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">차트를 달리는 남자 (514회)</title>
+    <desc lang="ko">차트를 달리는 남자 (514회)
+방송 : 재방송
+회차 : 514회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">514</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217194000 +0900" stop="20261217210000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">영화가 좋다 (1035회)</title>
+    <desc lang="ko">영화가 좋다 (1035회)
+방송 : 재방송
+회차 : 1035회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">1035</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217210000 +0900" stop="20261217222000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">이십세기 힛-트쏭 (330회)</title>
+    <desc lang="ko">이십세기 힛-트쏭 (330회)
+방송 : 재방송
+회차 : 330회
+장르 : 음악
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">음악</category>
+    <category lang="en">Music / Ballet / Dance</category>
+    <episode-num system="onscreen">330</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217222000 +0900" stop="20261217234000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">무엇이든 물어보살 (394회)</title>
+    <desc lang="ko">무엇이든 물어보살 (394회)
+방송 : 재방송
+회차 : 394회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">394</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217234000 +0900" stop="20261218012000 +0900" channel="KBS드라마.kr">
+    <title lang="ko">계약결혼 (12회)</title>
+    <desc lang="ko">계약결혼 (12회)
+방송 : 재방송
+회차 : 12회
+장르 : 예능
+등급 : 15세 이상 관람가</desc>
+    <category lang="ko">예능</category>
+    <episode-num system="onscreen">12</episode-num>
+    <previously-shown />
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
     </rating>
   </programme>
 </tv>
