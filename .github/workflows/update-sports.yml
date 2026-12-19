@@ -101,6 +101,10 @@ jobs:
         run: |
           epg2xml run --config epg2xml_sports.json --channelfile Channel.json --xmlfile sports_update_tmp.xml
 
+      - name: Collect SK drama channels from official API
+        run: |
+          python scripts/collect_sk_direct.py
+
       - name: Validate, merge, and publish
         run: |
           python - <<'PY'
@@ -108,6 +112,7 @@ jobs:
           import os
           import shutil
           import copy
+          import json
 
           old_root = ET.parse("epg_sports.xml").getroot()
           for item in list(old_root):
@@ -186,6 +191,25 @@ jobs:
                   if old_count >= 3 and new_count < old_count * 0.6:
                       continue
 
+                  replace_dates[cid].add(day)
+
+          # SK 공식 API 직접 수집 날짜 우선 반영
+          with open("sports_sk_direct_days.json", encoding="utf-8") as f:
+              direct_days = json.load(f)
+
+          expected_direct_ids = {
+              "KBS드라마.kr",
+              "MBC드라마.kr",
+              "TV조선2.kr"
+          }
+
+          if set(direct_days) != expected_direct_ids:
+              raise SystemExit("SK 직접 수집 채널 검증 실패")
+
+          for cid, dates in direct_days.items():
+              for day in dates:
+                  if day_counts[cid].get(day, 0) < 3:
+                      raise SystemExit(f"SK 편성표 검증 실패: {cid} {day}")
                   replace_dates[cid].add(day)
 
           updated_ids = {cid for cid, dates in replace_dates.items() if dates}
