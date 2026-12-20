@@ -178,7 +178,7 @@ jobs:
 
           update_ids = {
               cid for cid in program_ids
-              if all(day_counts[cid].get(d, 0) >= 3 for d in expected_days)
+              if any(day_counts[cid].get(d, 0) >= 3 for d in expected_days)
           }
 
           replace_dates = defaultdict(set)
