@@ -1,0 +1,271 @@
+name: Update SK All EPG
+
+on:
+  schedule:
+    - cron: '0 5 * * *'
+      timezone: 'Asia/Seoul'
+  workflow_dispatch:
+
+concurrency:
+  group: sk-all-epg-update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install epg2xml
+        run: |
+          python -m pip install --upgrade pip
+          pip install "epg2xml[curl] @ git+https://github.com/epg2xml/epg2xml.git@v2.8.2"
+
+      - name: Fix SK API endpoint
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import epg2xml.providers.sk as sk
+
+          p = Path(sk.__file__)
+          s = p.read_text(encoding="utf-8")
+
+          old = "https://www.bworld.co.kr/myb/core-prod/product/btv-channel/week-frmt-list"
+          new = "https://www.bworld.co.kr/services/live-schedule/btvcable-channel/week-frmt-list"
+
+          if old in s:
+              s = s.replace(old, new)
+              p.write_text(s, encoding="utf-8")
+          elif new not in s:
+              raise SystemExit("SK API 주소 확인 실패")
+
+          print("SK API 주소 확인 완료")
+          PY
+
+      - name: Limit SK request timeout
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import epg2xml.providers.sk as sk
+
+          p = Path(sk.__file__)
+          s = p.read_text(encoding="utf-8")
+          marker = "class SK(EPGProvider):"
+
+          if marker not in s:
+              raise SystemExit("SK 클래스 확인 실패")
+
+          pos = s.index(marker) + len(marker)
+          body = s[pos:pos+300]
+
+          if "timeout = 5.0" not in body:
+              s = s[:pos] + "\n    timeout = 5.0\n    retry_attempts = 1" + s[pos:]
+              p.write_text(s, encoding="utf-8")
+
+          print("SK 요청 설정 완료")
+
+          PY
+
+      - name: Refresh SK cache timestamp
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          from datetime import datetime, timezone
+
+          p = Path("Channel.json")
+          s = p.read_text(encoding="utf-8")
+
+          s, n = re.subn(
+              r'("SK"\s*:\s*\{\s*"UPDATED"\s*:\s*")[^"]+(")',
+              lambda m: m.group(1) + datetime.now(timezone.utc).isoformat() + m.group(2),
+              s,
+              count=1
+          )
+
+          if n != 1:
+              raise SystemExit("SK 캐시 갱신 실패")
+
+          p.write_text(s, encoding="utf-8")
+          print("SK 캐시 갱신 완료")
+          PY
+
+      - name: Collect SK EPG
+        run: |
+          epg2xml run \
+            --config epg2xml_sk_filtered_v2.json \
+            --channelfile Channel.json \
+            --xmlfile epg_sk_candidate.xml
+
+      - name: Validate and merge
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          from collections import defaultdict, Counter
+          from pathlib import Path
+          import copy
+          import os
+
+          old_file = Path("epg_sk_all.xml")
+          new_file = Path("epg_sk_candidate.xml")
+
+          if not old_file.exists() or not new_file.exists():
+              raise SystemExit("기존 EPG 또는 신규 EPG 파일 없음")
+
+          old_root = ET.parse(old_file).getroot()
+          new_root = ET.parse(new_file).getroot()
+
+          old_channels = old_root.findall("channel")
+          old_programs = old_root.findall("programme")
+
+          new_channels = new_root.findall("channel")
+          new_programs = new_root.findall("programme")
+
+          print("기존 채널:", len(old_channels))
+          print("신규 채널:", len(new_channels))
+          print("신규 편성표:", len(new_programs))
+
+          if len(new_channels) < 100:
+              raise SystemExit("신규 채널 수 부족")
+
+          if len(new_programs) < max(1000, int(len(old_programs) * 0.5)):
+              raise SystemExit("신규 편성표 수 부족. 기존 EPG 보존")
+
+          new_day_counts = defaultdict(int)
+          old_day_counts = defaultdict(int)
+
+          for p in new_programs:
+              day = p.get("start", "")[:8]
+              if len(day) == 8 and day.isdigit():
+                  new_day_counts[(p.get("channel"), day)] += 1
+
+          for p in old_programs:
+              day = p.get("start", "")[:8]
+              if len(day) == 8 and day.isdigit():
+                  old_day_counts[(p.get("channel"), day)] += 1
+
+          days = sorted({day for cid, day in new_day_counts})
+
+          if len(days) < 3:
+              raise SystemExit("신규 편성 날짜가 3일 미만입니다.")
+
+          target_days = set(days[-3:])
+          replace_dates = set()
+
+          for (cid, day), count in new_day_counts.items():
+              if day not in target_days or count < 3:
+                  continue
+
+              old_count = old_day_counts[(cid, day)]
+
+              if old_count >= 3 and count < old_count * 0.6:
+                  continue
+
+              replace_dates.add((cid, day))
+
+          # 기존 채널 정보 보존 및 신규 채널 추가
+          channel_map = {
+              c.get("id"): copy.deepcopy(c)
+              for c in old_channels
+          }
+
+          for c in new_channels:
+              if c.get("id") not in channel_map:
+                  channel_map[c.get("id")] = copy.deepcopy(c)
+
+          merged_root = ET.Element(old_root.tag, old_root.attrib)
+
+          for child in old_root:
+              if child.tag not in ("channel", "programme"):
+                  merged_root.append(copy.deepcopy(child))
+
+          for c in channel_map.values():
+              merged_root.append(c)
+
+          # 기존 자료 중 정상 교체 대상이 아닌 날짜는 보존
+          merged_programs = []
+
+          for p in old_programs:
+              day = p.get("start", "")[:8]
+              key = (p.get("channel"), day)
+
+              if day not in target_days:
+                  continue
+
+              if key in replace_dates:
+                  continue
+
+              merged_programs.append(copy.deepcopy(p))
+
+          # 정상 수집된 날짜만 신규 편성표 추가
+          for p in new_programs:
+              day = p.get("start", "")[:8]
+              key = (p.get("channel"), day)
+
+              if day in target_days and key in replace_dates:
+                  merged_programs.append(copy.deepcopy(p))
+
+          # 중복 제거
+          seen = set()
+
+          for p in merged_programs:
+              key = (p.get("channel"), p.get("start"), p.get("stop"))
+              if key in seen:
+                  continue
+              seen.add(key)
+              merged_root.append(p)
+
+          final_channels = merged_root.findall("channel")
+          final_programs = merged_root.findall("programme")
+
+          active_ids = {p.get("channel") for p in final_programs}
+
+          if len(active_ids) < max(100, int(len(old_channels) * 0.7)):
+              raise SystemExit("최종 활성 채널 부족. 기존 EPG 보존")
+
+          known_ids = {c.get("id") for c in final_channels}
+
+          if any(p.get("channel") not in known_ids for p in final_programs):
+              raise SystemExit("채널 연결 오류")
+
+          temp = Path("epg_sk_all_merged.xml")
+
+          ET.ElementTree(merged_root).write(
+              temp,
+              encoding="utf-8",
+              xml_declaration=True
+          )
+
+          ET.parse(temp)
+          os.replace(temp, old_file)
+
+          print("===== SK EPG 갱신 성공 =====")
+          print("채널:", len(final_channels))
+          print("편성표:", len(final_programs))
+          print("갱신 채널-날짜:", len(replace_dates))
+          print("편성 날짜:", sorted(target_days))
+          PY
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add Channel.json epg_sk_all.xml
+
+          if git diff --cached --quiet; then
+            echo "변경 사항 없음"
+          else
+            git commit -m "Update SK all-channel EPG"
+            git push
+          fi
