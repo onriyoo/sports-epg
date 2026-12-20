@@ -311,7 +311,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add epg_sports.xml backups/epg_sports_previous.xml
+          git add epg_sports.xml backups/epg_sports_previous.xml Channel.json
           if git diff --cached --quiet; then
             echo "변경된 EPG 없음"
           else
