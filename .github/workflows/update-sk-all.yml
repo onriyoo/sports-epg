@@ -230,8 +230,22 @@ jobs:
 
           active_ids = {p.get("channel") for p in final_programs}
 
-          if len(active_ids) < max(100, int(len(old_channels) * 0.7)):
-              raise SystemExit("최종 활성 채널 부족. 기존 EPG 보존")
+          old_ids = {c.get("id") for c in old_channels}
+          missing_old_ids = old_ids - active_ids
+
+          if missing_old_ids:
+              old_names = {
+                  c.get("id"): c.findtext("display-name", c.get("id"))
+                  for c in old_channels
+              }
+              missing_names = [
+                  old_names.get(cid, cid)
+                  for cid in sorted(missing_old_ids)
+              ]
+              raise SystemExit(
+                  "기존 채널 편성표 누락. 기존 EPG 보존: "
+                  + ", ".join(missing_names)
+              )
 
           known_ids = {c.get("id") for c in final_channels}
 
