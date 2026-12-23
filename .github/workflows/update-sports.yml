@@ -16,6 +16,8 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Seoul
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -116,6 +118,7 @@ jobs:
           import shutil
           import copy
           import json
+          from datetime import datetime, timedelta, timezone
 
           old_root = ET.parse("epg_sports.xml").getroot()
           for item in list(old_root):
@@ -168,7 +171,46 @@ jobs:
           all_days = sorted({d for days in day_counts.values() for d in days})
           if len(all_days) < 3:
               raise SystemExit("신규 편성표 날짜가 3일 미만입니다.")
-          expected_days = all_days[-3:]
+
+          kst = timezone(timedelta(hours=9))
+          today_kst = datetime.now(kst).date()
+          expected_days = [
+              (today_kst + timedelta(days=i)).strftime("%Y%m%d")
+              for i in range(3)
+          ]
+
+          print("한국 시간 기준 병합 날짜:", expected_days)
+
+          missing_days = [d for d in expected_days if d not in all_days]
+          if missing_days:
+              raise SystemExit(f"병합 대상 날짜 수집 누락: {missing_days}")
+
+          sk_config = json.load(open("epg2xml_sports.json", encoding="utf-8"))
+          sk_sports_ids = {
+              item["Name"]
+              for item in sk_config.get("SK", {}).get("MY_CHANNELS", [])
+              if item.get("Category") == "스포츠/레저"
+          }
+
+          if not sk_sports_ids:
+              raise SystemExit("SK 스포츠 채널 설정을 찾지 못했습니다.")
+
+          missing_sk_ids = sorted(sk_sports_ids - new_ids)
+          if missing_sk_ids:
+              raise SystemExit(f"SK 스포츠 채널 누락: {missing_sk_ids}")
+
+          for cid in sorted(sk_sports_ids):
+              insufficient = {
+                  day: day_counts[cid].get(day, 0)
+                  for day in expected_days
+                  if day_counts[cid].get(day, 0) < 3
+              }
+              if insufficient:
+                  raise SystemExit(
+                      f"SK 스포츠 편성 부족: {cid} {insufficient}"
+                  )
+
+          print("SK 스포츠 3일 편성 검증 통과:", len(sk_sports_ids))
 
           old_day_counts = defaultdict(lambda: defaultdict(int))
           for p in old_root.findall("programme"):
